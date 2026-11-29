@@ -1,125 +1,85 @@
 {
-  "updatedUtc": "2026-11-28T15:12:00Z",
+  "updatedUtc": "2026-11-29T15:56:25Z",
   "topics": [
     {
-      "title": "Space data-centre constellation",
-      "summary": "US regulators authorised SpaceX's proposed Starmind constellation, a plan for up to one million satellites supporting space-based computing that also raises questions about debris, emissions and astronomy.",
-      "discussionPrompt": "If computers really moved into orbit, what would amaze you most: the engineering, the solar power, or trying to keep the night sky friendly for stargazers?",
+      "title": "Ocean conservation funding",
+      "summary": "The Guardian reports that the UK's Blue Planet Fund may be reduced by about £200m, prompting debate over support for marine conservation and global ocean protection.",
+      "discussionPrompt": "If you could put a little extra funding toward one ocean goal, would it be cleaner beaches, reef restoration, sustainable fishing, or something else?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/business/environment/million-satellites-what-spacexs-starmind-could-mean-earth-space-2026-11-27/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut"]
     },
     {
-      "title": "Smaller Brussels sprouts",
-      "summary": "Britain's Brussels sprout harvest is reportedly smaller this year after a hot, dry summer affected the water-loving crop, putting a seasonal food detail in the climate conversation.",
-      "discussionPrompt": "If one holiday side dish had to become the star of dinner, which would you choose: sprouts, potatoes, stuffing, or something completely unexpected?",
+      "title": "AI and the future of maths",
+      "summary": "Mathematicians are discussing how AI-assisted solutions to long-standing problems could change research, teaching, and the value placed on understanding a proof.",
+      "discussionPrompt": "If a computer found the answer to a puzzle instantly, would you still want to work through it yourself for the fun of understanding it?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news?page=986."
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"]
+    },
+    {
+      "title": "Cybersecurity resilience",
+      "summary": "A UK cabinet minister warned that cyber-attacks on government departments could become more frequent after disruption to online pensions and benefits services.",
+      "discussionPrompt": "What small digital habit makes you feel most prepared: password managers, backups, software updates, or simply pausing before you click?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"]
+    },
+    {
+      "title": "Youth work and training",
+      "summary": "Experts say helping more young people into education, training, and good jobs could help countries adapt to an ageing population and a smaller workforce.",
+      "discussionPrompt": "What practical skill do you wish every school or workplace made easier to learn: cooking, budgeting, fixing things, public speaking, or something else?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say"]
     },
     {
       "title": "Belgian data-centre pause",
-      "summary": "Google was told to halt construction on a Belgian data centre over a planning-permit issue, spotlighting how rapidly growing computing projects meet local approval processes.",
-      "discussionPrompt": "When a big new project comes to town, what would you care about first: jobs, environmental impact, design, or whether locals were genuinely heard?",
+      "summary": "Belgian authorities told Google to halt work on a data centre while a planning-permit dispute is unresolved, highlighting local questions around large computing projects.",
+      "discussionPrompt": "When a big new project comes to town, what would matter most to you: jobs, water use, energy demand, design, or whether neighbours were heard?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btechnology/technology"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"]
     },
     {
-      "title": "A new Brussels museum",
-      "summary": "Brussels opened a major new museum development in a former Citroen garage, turning a large industrial site into a space for modern and contemporary art.",
-      "discussionPrompt": "What old building near you would make the best reinvention: a museum, library, indoor garden, music venue, or something else?",
+      "title": "Menopause treatment demand",
+      "summary": "A new study found US prescriptions for menopause hormone treatments have risen sharply, while some patients report difficulty finding estrogen patches.",
+      "discussionPrompt": "When demand for something suddenly jumps, what is the fairest response: make more, share supplies differently, or help people compare alternatives?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/uk?dcr=false"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"]
     },
     {
-      "title": "Working-class songs preserved",
-      "summary": "A folk singer is helping preserve songs from the Industrial Revolution's working-class communities, bringing old everyday stories to new audiences.",
-      "discussionPrompt": "What kind of everyday story deserves to become a song: the commute, a favourite local shop, family recipes, or the chaos of group chats?",
+      "title": "Spain heads to the polls",
+      "summary": "Spain is voting in a snap general election after a dispute over housing legislation, with polling suggesting a close and consequential contest.",
+      "discussionPrompt": "If a town had one big issue to solve first, would you choose housing, transit, jobs, public spaces, or something that rarely gets enough attention?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/music/2026/nov/27/jennifer-reid-interview-folk-singer-working-class-industrial-revolution-broadsides"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"]
     },
     {
-      "title": "Sharper tide forecasts",
-      "summary": "New ways of measuring tides could improve flood forecasting, offering communities a more detailed view of changing water levels and coastal risk.",
-      "discussionPrompt": "If your phone could send one genuinely useful local alert, would you pick flood risk, transit delays, air quality, or the perfect time for a walk?",
+      "title": "Delivery-card scams",
+      "summary": "UK consumers are being warned about fake missed-delivery cards that use QR codes to steer people toward payment scams.",
+      "discussionPrompt": "What makes a message feel trustworthy to you, and what is your personal rule for checking that it is real before responding?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Bscience/science"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card"]
     },
     {
-      "title": "Markets rebound after holiday",
-      "summary": "US stock indexes rose in a shortened session as investors returned to AI-linked technology shares, ending a volatile week with broad gains.",
-      "discussionPrompt": "When something bounces back after a rough week, do you see it as a fresh start or a reminder to slow down and look twice?",
+      "title": "Teachers' pension transfer",
+      "summary": "Retired teachers in England and Wales report payment and service problems following a transfer to a new pension-scheme administrator.",
+      "discussionPrompt": "When a service changes hands, what reassures you most: clear updates, a real person to contact, simple instructions, or a smooth experience you barely notice?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"]
     },
     {
-      "title": "Jobs report watch",
-      "summary": "Investors are looking toward the next US employment report and central-bank decisions, with technology earnings also expected to shape the mood in markets.",
-      "discussionPrompt": "What is your personal version of an economic indicator: coffee prices, concert tickets, grocery bills, or whether your favourite shop has a sale?",
+      "title": "A milestone over the South Pole",
+      "summary": "On this date in 1929, an expedition led by Richard Byrd completed the first airplane flight over the South Pole, according to the Associated Press.",
+      "discussionPrompt": "If you could join one historic journey as an observer, would you choose a polar flight, an ocean voyage, a moon mission, or an early road trip?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/"
-      ]
-    },
-    {
-      "title": "Electrification keeps moving",
-      "summary": "After COP31 stalled, countries and companies highlighted continued investment in electrification, including expanding power grids and cleaner heavy transport.",
-      "discussionPrompt": "Which change would you notice most in everyday life: quieter electric buses, more charging spots, cleaner deliveries, or a more reliable local grid?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/sustainability/climate-energy/cop31-stalls-countries-companies-rally-around-electrification--ecmii-2026-11-26/"
-      ]
-    },
-    {
-      "title": "AI helps conservation work",
-      "summary": "Environmental groups are using AI for tasks such as sorting and translating field notes, while also weighing the energy and land demands of data centres.",
-      "discussionPrompt": "What repetitive task would you gladly hand to a helpful assistant: sorting photos, planning meals, translating notes, or finding lost files?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/sustainability/cop/environmental-groups-embrace-ai-even-they-warn-data-center-impacts-2026-11-07/"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/6b7d1bc2fca305df9aae81de2a471377"]
     }
   ]
 }
