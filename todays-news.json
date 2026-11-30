@@ -1,85 +1,127 @@
 {
-  "updatedUtc": "2026-11-29T15:56:25Z",
+  "updatedUtc": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n2026-11-30T15:53:51Z",
   "topics": [
     {
-      "title": "Ocean conservation funding",
-      "summary": "The Guardian reports that the UK's Blue Planet Fund may be reduced by about £200m, prompting debate over support for marine conservation and global ocean protection.",
-      "discussionPrompt": "If you could put a little extra funding toward one ocean goal, would it be cleaner beaches, reef restoration, sustainable fishing, or something else?",
+      "title": "AI guardrails in focus",
+      "summary": "Britain's prime minister urged international guardrails for advanced AI, saying oversight must keep pace as capabilities develop.",
+      "discussionPrompt": "When a new technology moves quickly, what kind of guardrail feels most useful: clear rules, independent testing, or teaching people how it works?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a"
+      ]
     },
     {
-      "title": "AI and the future of maths",
-      "summary": "Mathematicians are discussing how AI-assisted solutions to long-standing problems could change research, teaching, and the value placed on understanding a proof.",
-      "discussionPrompt": "If a computer found the answer to a puzzle instantly, would you still want to work through it yourself for the fun of understanding it?",
+      "title": "AI lab pauses for safety",
+      "summary": "Anthropic said it will delay its next model by at least six weeks while it strengthens security and alignment work.",
+      "discussionPrompt": "Would you rather a promising new tool arrive early, or arrive later with more testing behind it?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+      ]
     },
     {
-      "title": "Cybersecurity resilience",
-      "summary": "A UK cabinet minister warned that cyber-attacks on government departments could become more frequent after disruption to online pensions and benefits services.",
-      "discussionPrompt": "What small digital habit makes you feel most prepared: password managers, backups, software updates, or simply pausing before you click?",
+      "title": "Tech stocks lift markets",
+      "summary": "Technology shares helped lift major U.S. indexes after a volatile November, though markets remained below recent highs.",
+      "discussionPrompt": "When prices swing around, do you tune it out, get curious about the reasons, or prefer to focus on everyday budgets?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+      ]
     },
     {
-      "title": "Youth work and training",
-      "summary": "Experts say helping more young people into education, training, and good jobs could help countries adapt to an ageing population and a smaller workforce.",
-      "discussionPrompt": "What practical skill do you wish every school or workplace made easier to learn: cooking, budgeting, fixing things, public speaking, or something else?",
+      "title": "Canada reports slower growth",
+      "summary": "Canada's economy grew 0.5% in the third quarter, with investment and household spending helping offset weaker exports and inventory changes.",
+      "discussionPrompt": "What feels like the best sign that a local economy is doing well: busy shops, good jobs, new homes, or something else?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say"]
+      "sourceNames": [
+        "The Guardian",
+        "Statistics Canada"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+        "https://www.statcan.gc.ca/en/start"
+      ]
     },
     {
-      "title": "Belgian data-centre pause",
-      "summary": "Belgian authorities told Google to halt work on a data centre while a planning-permit dispute is unresolved, highlighting local questions around large computing projects.",
-      "discussionPrompt": "When a big new project comes to town, what would matter most to you: jobs, water use, energy demand, design, or whether neighbours were heard?",
+      "title": "Japan rate decision watched",
+      "summary": "Markets are watching signals from Japan's central bank ahead of its December meeting, as policymakers weigh persistent inflation.",
+      "discussionPrompt": "If prices were rising too fast, would you rather see policymakers act quickly or move carefully to avoid disrupting growth?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
+      ]
     },
     {
-      "title": "Menopause treatment demand",
-      "summary": "A new study found US prescriptions for menopause hormone treatments have risen sharply, while some patients report difficulty finding estrogen patches.",
-      "discussionPrompt": "When demand for something suddenly jumps, what is the fairest response: make more, share supplies differently, or help people compare alternatives?",
+      "title": "Clean-power plans continue",
+      "summary": "Reuters reports that countries and businesses are pursuing electrification investments after COP31, even though the summit ended without an overall deal.",
+      "discussionPrompt": "If your neighbourhood could electrify one thing first, would you pick buses, home heating, delivery trucks, or another everyday system?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/sustainability/climate-energy/race-lead-age-electricity-has-begun-regardless-cop31-result--ecmii-2026-11-30/"
+      ]
     },
     {
-      "title": "Spain heads to the polls",
-      "summary": "Spain is voting in a snap general election after a dispute over housing legislation, with polling suggesting a close and consequential contest.",
-      "discussionPrompt": "If a town had one big issue to solve first, would you choose housing, transit, jobs, public spaces, or something that rarely gets enough attention?",
+      "title": "Blood tests for unknown cancers",
+      "summary": "England's health service says it plans routine genomic liquid-biopsy testing for some patients whose cancers are difficult to identify.",
+      "discussionPrompt": "What medical advance would you most want to see become easier to access: earlier tests, faster appointments, or more personalized care?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/science"
+      ]
     },
     {
-      "title": "Delivery-card scams",
-      "summary": "UK consumers are being warned about fake missed-delivery cards that use QR codes to steer people toward payment scams.",
-      "discussionPrompt": "What makes a message feel trustworthy to you, and what is your personal rule for checking that it is real before responding?",
+      "title": "Pleiades shine in the evening",
+      "summary": "Skywatchers are being encouraged to look for the Pleiades cluster, which is especially visible in the northern evening sky at this time of year.",
+      "discussionPrompt": "Do you have a favorite thing to spot in a night sky: a planet, a constellation, a meteor shower, or simply a really dark view?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/science"
+      ]
     },
     {
-      "title": "Teachers' pension transfer",
-      "summary": "Retired teachers in England and Wales report payment and service problems following a transfer to a new pension-scheme administrator.",
-      "discussionPrompt": "When a service changes hands, what reassures you most: clear updates, a real person to contact, simple instructions, or a smooth experience you barely notice?",
+      "title": "Space cooperation expands",
+      "summary": "China sent its first foreign astronaut to its space station, a step highlighted as its orbital program broadens international partnerships.",
+      "discussionPrompt": "If you could invite one country to join a shared space project, what would you hope the team would explore first?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/science"
+      ]
     },
     {
-      "title": "A milestone over the South Pole",
-      "summary": "On this date in 1929, an expedition led by Richard Byrd completed the first airplane flight over the South Pole, according to the Associated Press.",
-      "discussionPrompt": "If you could join one historic journey as an observer, would you choose a polar flight, an ocean voyage, a moon mission, or an early road trip?",
+      "title": "Dark-sky towns gain attention",
+      "summary": "A small Tasmanian community is working toward dark-sky recognition, emphasizing the value of reducing light pollution for residents and stargazers.",
+      "discussionPrompt": "Would you trade a little nighttime brightness for better stars overhead, or do you prefer plenty of lights after dark?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/6b7d1bc2fca305df9aae81de2a471377"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/science"
+      ]
     }
   ]
 }
