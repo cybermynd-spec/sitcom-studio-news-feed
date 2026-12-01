@@ -1,126 +1,124 @@
 {
-  "updatedUtc": "2026-11-30T15:54:07Z",
+  "updatedUtc": "2026-12-01T15:16:02.576Z",
   "topics": [
     {
-      "title": "AI guardrails in focus",
-      "summary": "Britain's prime minister urged international guardrails for advanced AI, saying oversight must keep pace as capabilities develop.",
-      "discussionPrompt": "When a new technology moves quickly, what kind of guardrail feels most useful: clear rules, independent testing, or teaching people how it works?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a"
-      ]
-    },
-    {
-      "title": "AI lab pauses for safety",
-      "summary": "Anthropic said it will delay its next model by at least six weeks while it strengthens security and alignment work.",
-      "discussionPrompt": "Would you rather a promising new tool arrive early, or arrive later with more testing behind it?",
+      "title": "School testing rethink",
+      "summary": "England plans to scrap spelling and grammar tests for primary-school leavers and reduce GCSE exam time, as part of a broader education overhaul.",
+      "discussionPrompt": "What school skill would you trade a little test time for: cooking, money basics, teamwork, or something completely different?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+        "https://www.theguardian.com/theguardian/2026/dec/01"
       ]
     },
     {
-      "title": "Tech stocks lift markets",
-      "summary": "Technology shares helped lift major U.S. indexes after a volatile November, though markets remained below recent highs.",
-      "discussionPrompt": "When prices swing around, do you tune it out, get curious about the reasons, or prefer to focus on everyday budgets?",
+      "title": "AI encryption breakthrough",
+      "summary": "Anthropic says it has made progress against an advanced form of encryption, renewing discussion about how AI advances could reshape data security.",
+      "discussionPrompt": "Would better encryption make you feel more relaxed online, or does it mostly make digital life feel even more mysterious?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Associated Press"
+        "The Guardian"
       ],
       "sourceUrls": [
-        "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+        "https://www.theguardian.com/technology/2026/dec/01/all"
       ]
     },
     {
-      "title": "Canada reports slower growth",
-      "summary": "Canada's economy grew 0.5% in the third quarter, with investment and household spending helping offset weaker exports and inventory changes.",
-      "discussionPrompt": "What feels like the best sign that a local economy is doing well: busy shops, good jobs, new homes, or something else?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian",
-        "Statistics Canada"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-        "https://www.statcan.gc.ca/en/start"
-      ]
-    },
-    {
-      "title": "Japan rate decision watched",
-      "summary": "Markets are watching signals from Japan's central bank ahead of its December meeting, as policymakers weigh persistent inflation.",
-      "discussionPrompt": "If prices were rising too fast, would you rather see policymakers act quickly or move carefully to avoid disrupting growth?",
+      "title": "Markets start December higher",
+      "summary": "The S&P 500 and Nasdaq opened higher as AI-linked shares continued recovering from November's sharp technology-stock selloff.",
+      "discussionPrompt": "When a favorite thing has a rough month, do you stick with it, wait quietly, or start looking for a new favorite?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Reuters"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
+        "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
       ]
     },
     {
-      "title": "Clean-power plans continue",
-      "summary": "Reuters reports that countries and businesses are pursuing electrification investments after COP31, even though the summit ended without an overall deal.",
-      "discussionPrompt": "If your neighbourhood could electrify one thing first, would you pick buses, home heating, delivery trucks, or another everyday system?",
+      "title": "Euro-zone inflation cools",
+      "summary": "Euro-zone inflation slowed more than expected in November, though it remains above the European Central Bank's target ahead of its December meeting.",
+      "discussionPrompt": "What everyday price change do you notice first: groceries, fuel, streaming, eating out, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Reuters"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/sustainability/climate-energy/race-lead-age-electricity-has-begun-regardless-cop31-result--ecmii-2026-11-30/"
+        "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/"
       ]
     },
     {
-      "title": "Blood tests for unknown cancers",
-      "summary": "England's health service says it plans routine genomic liquid-biopsy testing for some patients whose cancers are difficult to identify.",
-      "discussionPrompt": "What medical advance would you most want to see become easier to access: earlier tests, faster appointments, or more personalized care?",
+      "title": "Dollar eases before data",
+      "summary": "The U.S. dollar dipped from a 20-month high as investors awaited labor-market data and a Federal Reserve meeting next week.",
+      "discussionPrompt": "Do you enjoy watching big economic signals, or do they only become interesting when they affect ordinary plans?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/"
+      ]
+    },
+    {
+      "title": "Shipping eyes Suez return",
+      "summary": "Hapag-Lloyd expects a full return to the Suez Canal in early 2027 after beginning a gradual shift back to the route this month.",
+      "discussionPrompt": "If you could watch one everyday item travel from factory to home, what would you pick and why?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
+      ]
+    },
+    {
+      "title": "El Niño and water planning",
+      "summary": "Reuters highlights growing concern over El Niño's effects on rainfall, farming and water planning in parts of India and South Africa.",
+      "discussionPrompt": "What small habit helps you use water thoughtfully without making daily life feel like a chore?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/sustainability/el-nino-toll-hits-india-south-africa-2026-12-01/"
+      ]
+    },
+    {
+      "title": "Museum reopens in Athens",
+      "summary": "Athens has reopened the Old Acropolis Museum, presenting it as a space for dialogue between ancient history and contemporary life.",
+      "discussionPrompt": "If you could reopen one old building in your town for a new purpose, what would you turn it into?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/science"
+        "https://www.theguardian.com/theguardian/2026/dec/01"
       ]
     },
     {
-      "title": "Pleiades shine in the evening",
-      "summary": "Skywatchers are being encouraged to look for the Pleiades cluster, which is especially visible in the northern evening sky at this time of year.",
-      "discussionPrompt": "Do you have a favorite thing to spot in a night sky: a planet, a constellation, a meteor shower, or simply a really dark view?",
+      "title": "Japan temples face copper thefts",
+      "summary": "Japanese temples and shrines are facing copper thefts as metal prices rise, prompting concern for heritage sites and local communities.",
+      "discussionPrompt": "Which local landmark would you miss most if it disappeared from the neighborhood?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/science"
+        "https://www.theguardian.com/theguardian/2026/dec/01"
       ]
     },
     {
-      "title": "Space cooperation expands",
-      "summary": "China sent its first foreign astronaut to its space station, a step highlighted as its orbital program broadens international partnerships.",
-      "discussionPrompt": "If you could invite one country to join a shared space project, what would you hope the team would explore first?",
+      "title": "Wildfire-risk research",
+      "summary": "New research says wildfires could pose a high risk to a third of England's critical infrastructure, highlighting the value of resilience planning.",
+      "discussionPrompt": "What makes a neighborhood feel ready for a difficult weather day: good alerts, helpful neighbors, sturdy buildings, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/science"
-      ]
-    },
-    {
-      "title": "Dark-sky towns gain attention",
-      "summary": "A small Tasmanian community is working toward dark-sky recognition, emphasizing the value of reducing light pollution for residents and stargazers.",
-      "discussionPrompt": "Would you trade a little nighttime brightness for better stars overhead, or do you prefer plenty of lights after dark?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/science"
+        "https://www.theguardian.com/tone/news"
       ]
     }
   ]
