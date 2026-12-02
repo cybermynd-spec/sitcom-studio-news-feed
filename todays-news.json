@@ -1,124 +1,126 @@
 {
-  "updatedUtc": "2026-12-01T15:16:02.576Z",
+  "updatedUtc": "2026-12-02T15:33:46.078Z",
   "topics": [
     {
-      "title": "School testing rethink",
-      "summary": "England plans to scrap spelling and grammar tests for primary-school leavers and reduce GCSE exam time, as part of a broader education overhaul.",
-      "discussionPrompt": "What school skill would you trade a little test time for: cooking, money basics, teamwork, or something completely different?",
+      "title": "Buffett remembered",
+      "summary": "Berkshire Hathaway says Warren Buffett, the investor and philanthropist known as the Oracle of Omaha, has died at 96, prompting reflection on his long-running approach to business and giving.",
+      "discussionPrompt": "What makes someone’s advice stick for decades: the numbers, the stories, or the way they treat people?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Guardian"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/theguardian/2026/dec/01"
+        "https://apnews.com/article/eb3d24dc3a4446eb853d72a21edd84e0"
       ]
     },
     {
-      "title": "AI encryption breakthrough",
-      "summary": "Anthropic says it has made progress against an advanced form of encryption, renewing discussion about how AI advances could reshape data security.",
-      "discussionPrompt": "Would better encryption make you feel more relaxed online, or does it mostly make digital life feel even more mysterious?",
+      "title": "NATO talks in Brussels",
+      "summary": "NATO foreign ministers met in Brussels as Secretary of State Marco Rubio and allies discussed support for Ukraine and wider concerns about European security.",
+      "discussionPrompt": "When a big group has to solve a tense problem, what usually helps most: private talks, clear rules, or a really good mediator?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Guardian"
+        "Associated Press",
+        "NATO"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/technology/2026/dec/01/all"
+        "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+        "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/remarks-by-nato-secretary-general-and-us-secretary-of-state"
       ]
     },
     {
-      "title": "Markets start December higher",
-      "summary": "The S&P 500 and Nasdaq opened higher as AI-linked shares continued recovering from November's sharp technology-stock selloff.",
-      "discussionPrompt": "When a favorite thing has a rough month, do you stick with it, wait quietly, or start looking for a new favorite?",
+      "title": "China chip budgets shift",
+      "summary": "Reuters reports that Tencent, Alibaba and ByteDance are shifting part of planned Nvidia spending toward domestic chip alternatives after new U.S. restrictions.",
+      "discussionPrompt": "If a favorite tool suddenly got harder to buy, would you hunt for a local substitute or change your plans entirely?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Reuters"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+        "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
       ]
     },
     {
-      "title": "Euro-zone inflation cools",
-      "summary": "Euro-zone inflation slowed more than expected in November, though it remains above the European Central Bank's target ahead of its December meeting.",
-      "discussionPrompt": "What everyday price change do you notice first: groceries, fuel, streaming, eating out, or something else?",
+      "title": "AI shares keep markets mixed",
+      "summary": "Wall Street was mixed as declines in Nvidia and other AI-related stocks offset gains elsewhere, keeping investor attention on the pace and cost of the technology boom.",
+      "discussionPrompt": "When something exciting gets expensive fast, do you see it as a warning sign or the price of trying something new?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Reuters"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/"
+        "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
       ]
     },
     {
-      "title": "Dollar eases before data",
-      "summary": "The U.S. dollar dipped from a 20-month high as investors awaited labor-market data and a Federal Reserve meeting next week.",
-      "discussionPrompt": "Do you enjoy watching big economic signals, or do they only become interesting when they affect ordinary plans?",
+      "title": "Baseball lockout begins",
+      "summary": "Major League Baseball has locked out players after its labor agreement expired, with a proposed salary cap at the center of negotiations over the 2027 season.",
+      "discussionPrompt": "If you were designing a sports league, would you prioritize equal chances for every team or let the biggest spenders go all out?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Reuters"
+        "MLB"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/"
+        "https://www.mlb.com/giants/news/mlb-lockout-begins-december-2-2026"
       ]
     },
     {
-      "title": "Shipping eyes Suez return",
-      "summary": "Hapag-Lloyd expects a full return to the Suez Canal in early 2027 after beginning a gradual shift back to the route this month.",
-      "discussionPrompt": "If you could watch one everyday item travel from factory to home, what would you pick and why?",
+      "title": "Tiger Woods returns",
+      "summary": "Tiger Woods is returning to competitive golf at the Hero World Challenge after a long recovery, using the event to gauge what he may be able to play next season.",
+      "discussionPrompt": "What is the best kind of comeback: a quiet practice run, a big public moment, or simply getting back to something you love?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Reuters"
+        "Associated Press / Local 10"
       ],
       "sourceUrls": [
-        "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
+        "https://www.local10.com/sports/2026/12/01/tiger-woods-feels-hes-on-the-good-side-of-recovery-and-thinks-he-has-more-left/"
       ]
     },
     {
-      "title": "El Niño and water planning",
-      "summary": "Reuters highlights growing concern over El Niño's effects on rainfall, farming and water planning in parts of India and South Africa.",
-      "discussionPrompt": "What small habit helps you use water thoughtfully without making daily life feel like a chore?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.reuters.com/sustainability/el-nino-toll-hits-india-south-africa-2026-12-01/"
-      ]
-    },
-    {
-      "title": "Museum reopens in Athens",
-      "summary": "Athens has reopened the Old Acropolis Museum, presenting it as a space for dialogue between ancient history and contemporary life.",
-      "discussionPrompt": "If you could reopen one old building in your town for a new purpose, what would you turn it into?",
+      "title": "Gaia data opens a galaxy",
+      "summary": "A major new release from the European Space Agency’s Gaia mission offers astronomers a vast Milky Way dataset, including candidates for planets and dormant black holes.",
+      "discussionPrompt": "If you could get one giant map of the universe or one close-up answer about Earth, which would you choose?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/theguardian/2026/dec/01"
+        "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
       ]
     },
     {
-      "title": "Japan temples face copper thefts",
-      "summary": "Japanese temples and shrines are facing copper thefts as metal prices rise, prompting concern for heritage sites and local communities.",
-      "discussionPrompt": "Which local landmark would you miss most if it disappeared from the neighborhood?",
+      "title": "AI heart-risk screening",
+      "summary": "England’s health guidance recommends an AI tool that analyzes cardiac CT scans for hidden inflammation, aiming to help clinicians identify some long-term heart risks earlier.",
+      "discussionPrompt": "Where would you most welcome a careful AI helper: spotting patterns in health data, planning travel, or organizing a messy room?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/theguardian/2026/dec/01"
+        "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
       ]
     },
     {
-      "title": "Wildfire-risk research",
-      "summary": "New research says wildfires could pose a high risk to a third of England's critical infrastructure, highlighting the value of resilience planning.",
-      "discussionPrompt": "What makes a neighborhood feel ready for a difficult weather day: good alerts, helpful neighbors, sturdy buildings, or something else?",
+      "title": "EU EV sales milestone",
+      "summary": "Battery-electric vehicles outsold petrol cars across the EU over a full year for the first time, according to new data tracking registrations through October.",
+      "discussionPrompt": "What would persuade you to try an electric car first: quieter rides, lower running costs, charging convenience, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/tone/news"
+        "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+      ]
+    },
+    {
+      "title": "Planting trees thoughtfully",
+      "summary": "Research in Peru’s Andes suggests that reforestation can reduce water reaching aquifers when tree planting replaces native grasslands, underscoring the value of planting the right species in the right place.",
+      "discussionPrompt": "What sounds more useful to learn in school: how to grow a garden, how to save water, or how to identify local plants?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis"
       ]
     }
   ]
