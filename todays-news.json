@@ -1,84 +1,46 @@
 {
-  "updatedUtc": "2026-12-02T15:33:46.078Z",
+  "updatedUtc": "2026-12-03T16:51:39.338Z",
   "topics": [
     {
-      "title": "Buffett remembered",
-      "summary": "Berkshire Hathaway says Warren Buffett, the investor and philanthropist known as the Oracle of Omaha, has died at 96, prompting reflection on his long-running approach to business and giving.",
-      "discussionPrompt": "What makes someone’s advice stick for decades: the numbers, the stories, or the way they treat people?",
+      "title": "Encryption upgrade push",
+      "summary": "Major technology companies backed U.S. guidance urging organizations to move toward post-quantum encryption standards as researchers and governments prepare for future cybersecurity risks.",
+      "discussionPrompt": "What is something you would happily upgrade before it breaks: your phone, your home security, or your favorite old recipe?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Associated Press"
       ],
       "sourceUrls": [
-        "https://apnews.com/article/eb3d24dc3a4446eb853d72a21edd84e0"
+        "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
       ]
     },
     {
-      "title": "NATO talks in Brussels",
-      "summary": "NATO foreign ministers met in Brussels as Secretary of State Marco Rubio and allies discussed support for Ukraine and wider concerns about European security.",
-      "discussionPrompt": "When a big group has to solve a tense problem, what usually helps most: private talks, clear rules, or a really good mediator?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press",
-        "NATO"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
-        "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/remarks-by-nato-secretary-general-and-us-secretary-of-state"
-      ]
-    },
-    {
-      "title": "China chip budgets shift",
-      "summary": "Reuters reports that Tencent, Alibaba and ByteDance are shifting part of planned Nvidia spending toward domestic chip alternatives after new U.S. restrictions.",
-      "discussionPrompt": "If a favorite tool suddenly got harder to buy, would you hunt for a local substitute or change your plans entirely?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
-      ]
-    },
-    {
-      "title": "AI shares keep markets mixed",
-      "summary": "Wall Street was mixed as declines in Nvidia and other AI-related stocks offset gains elsewhere, keeping investor attention on the pace and cost of the technology boom.",
-      "discussionPrompt": "When something exciting gets expensive fast, do you see it as a warning sign or the price of trying something new?",
+      "title": "Markets digest AI jitters",
+      "summary": "U.S. stocks and bitcoin slipped as investors weighed warnings about AI-related encryption risks, while lower oil prices and economic data also shaped trading.",
+      "discussionPrompt": "When prices jump around, do you follow every headline or prefer to tune out the noise and think long term?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Associated Press"
       ],
       "sourceUrls": [
-        "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
+        "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
       ]
     },
     {
-      "title": "Baseball lockout begins",
-      "summary": "Major League Baseball has locked out players after its labor agreement expired, with a proposed salary cap at the center of negotiations over the 2027 season.",
-      "discussionPrompt": "If you were designing a sports league, would you prioritize equal chances for every team or let the biggest spenders go all out?",
+      "title": "Europe weighs data-centre growth",
+      "summary": "A Guardian investigation says planned European AI data centres could sharply increase electricity demand and emissions, raising questions about how digital expansion and climate goals can coexist.",
+      "discussionPrompt": "If your town got a huge new data centre, what would you ask about first: jobs, power use, water, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "MLB"
+        "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.mlb.com/giants/news/mlb-lockout-begins-december-2-2026"
+        "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution"
       ]
     },
     {
-      "title": "Tiger Woods returns",
-      "summary": "Tiger Woods is returning to competitive golf at the Hero World Challenge after a long recovery, using the event to gauge what he may be able to play next season.",
-      "discussionPrompt": "What is the best kind of comeback: a quiet practice run, a big public moment, or simply getting back to something you love?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press / Local 10"
-      ],
-      "sourceUrls": [
-        "https://www.local10.com/sports/2026/12/01/tiger-woods-feels-hes-on-the-good-side-of-recovery-and-thinks-he-has-more-left/"
-      ]
-    },
-    {
-      "title": "Gaia data opens a galaxy",
-      "summary": "A major new release from the European Space Agency’s Gaia mission offers astronomers a vast Milky Way dataset, including candidates for planets and dormant black holes.",
-      "discussionPrompt": "If you could get one giant map of the universe or one close-up answer about Earth, which would you choose?",
+      "title": "Gaia maps the Milky Way",
+      "summary": "A new Gaia data release gives astronomers observations of 2.8 billion stars and other objects, helping them study potential planets, dormant black holes and the Milky Way's history.",
+      "discussionPrompt": "Would you rather explore a hidden corner of our galaxy or get a perfect map of every trail on Earth?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
@@ -89,8 +51,8 @@
     },
     {
       "title": "AI heart-risk screening",
-      "summary": "England’s health guidance recommends an AI tool that analyzes cardiac CT scans for hidden inflammation, aiming to help clinicians identify some long-term heart risks earlier.",
-      "discussionPrompt": "Where would you most welcome a careful AI helper: spotting patterns in health data, planning travel, or organizing a messy room?",
+      "summary": "England's health guidance recommends an AI tool that analyzes cardiac CT scans for hidden inflammation, aiming to help clinicians identify some long-term heart risks earlier.",
+      "discussionPrompt": "Where would you most welcome a careful AI helper: spotting health patterns, planning travel, or organizing a messy room?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
@@ -100,27 +62,63 @@
       ]
     },
     {
-      "title": "EU EV sales milestone",
-      "summary": "Battery-electric vehicles outsold petrol cars across the EU over a full year for the first time, according to new data tracking registrations through October.",
-      "discussionPrompt": "What would persuade you to try an electric car first: quieter rides, lower running costs, charging convenience, or something else?",
+      "title": "Lightning forecast raises questions",
+      "summary": "A new forecast reported by the Guardian says cloud-to-ground lightning could become much more common by century's end as the climate warms.",
+      "discussionPrompt": "What kind of weather makes you want to stay in and watch the sky: rain, snow, thunder, or a windy day?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+        "https://www.theguardian.com/campaign/email/green-light"
       ]
     },
     {
-      "title": "Planting trees thoughtfully",
-      "summary": "Research in Peru’s Andes suggests that reforestation can reduce water reaching aquifers when tree planting replaces native grasslands, underscoring the value of planting the right species in the right place.",
-      "discussionPrompt": "What sounds more useful to learn in school: how to grow a garden, how to save water, or how to identify local plants?",
+      "title": "NSW forest policy proposal",
+      "summary": "New South Wales Labor says native forest logging would end by 2030 if it wins the election, pairing the proposal with protection for 1.5 million hectares of bushland.",
+      "discussionPrompt": "When a place is both a workplace and a wild space, what makes a compromise feel fair to you?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis"
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
+    },
+    {
+      "title": "River swimming quality spotlight",
+      "summary": "The Guardian reports that most designated English river swimming spots received poor water-quality ratings, renewing attention on monitoring and clean-water efforts.",
+      "discussionPrompt": "What would make a local river or lake feel like a real community treasure to you?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
+    },
+    {
+      "title": "Wildlife bridge opens in Los Angeles",
+      "summary": "The world's largest wildlife bridge has opened over a Los Angeles freeway, creating a new crossing for animals moving between habitats split by traffic.",
+      "discussionPrompt": "If you could build a crossing just for animals near any road, what creatures would you hope to help?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
+    },
+    {
+      "title": "Beachgoers get bluebottle forecasts",
+      "summary": "An Australian forecasting app is helping beachgoers anticipate bluebottle activity, offering a practical way to plan safer, more comfortable days by the water.",
+      "discussionPrompt": "What tiny bit of local information would improve a day out most: weather, crowds, parking, or wildlife sightings?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
       ]
     }
   ]
