@@ -1,124 +1,125 @@
 {
-  "updatedUtc": "2026-12-03T16:51:39.338Z",
+  "updatedUtc": "2026-12-04T15:46:35.088Z",
   "topics": [
     {
-      "title": "Encryption upgrade push",
-      "summary": "Major technology companies backed U.S. guidance urging organizations to move toward post-quantum encryption standards as researchers and governments prepare for future cybersecurity risks.",
-      "discussionPrompt": "What is something you would happily upgrade before it breaks: your phone, your home security, or your favorite old recipe?",
+      "title": "UK data-centre power debate",
+      "summary": "An investigation found that proposed UK data centres could greatly increase electricity demand, prompting debate over how digital growth can fit alongside grid capacity and climate goals.",
+      "discussionPrompt": "If a giant data centre came to town, what would you ask about first: jobs, electricity, water, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+      ]
+    },
+    {
+      "title": "OECD flags AI investment risk",
+      "summary": "The OECD raised its global growth outlook while warning that concentrated AI investment and unmet earnings expectations could create financial-market risks.",
+      "discussionPrompt": "When a new technology gets huge investment, what makes you feel it is genuinely useful rather than just fashionable?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+      ]
+    },
+    {
+      "title": "Electric vehicles gain UK share",
+      "summary": "Battery-electric vehicles reached a record 34.3% share of UK new-car sales in November, according to industry figures reported by the Guardian.",
+      "discussionPrompt": "What would make an electric car feel practical for your everyday life: charging, price, range, or something more surprising?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+      ]
+    },
+    {
+      "title": "Toronto preserves physical knowledge",
+      "summary": "The University of Toronto's Downsview facility now stores millions of books, films, maps and other artifacts, preserving material that may never be digitized.",
+      "discussionPrompt": "What physical object would you save in a time capsule to explain everyday life right now?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/books/2026/dec/04/canada-doomsday-vault-books-imax-reels-leonard-cohen-fedora"
+      ]
+    },
+    {
+      "title": "Chess title race tightens",
+      "summary": "Uzbek grandmaster Javokhir Sindarov held a two-point lead over Gukesh Dommaraju in the World Championship match in Geneva.",
+      "discussionPrompt": "Would you rather win by a clever surprise move or by patiently outlasting everyone else?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/sport/2026/dec/04/chess-sindarov-stays-two-points-clear-of-gukesh-in-world-championship-race"
+      ]
+    },
+    {
+      "title": "Shipping climate levy talks",
+      "summary": "Countries meeting at the International Maritime Organization are debating a proposed levy on shipping emissions, with concerns that long-running plans could be delayed or weakened.",
+      "discussionPrompt": "If cargo ships had to get much cleaner, where do you think the cleverest solution would come from: fuel, design, or logistics?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
+      ]
+    },
+    {
+      "title": "Canada revises climate approach",
+      "summary": "Canada announced it expects to miss its 2030 emissions target while emphasizing infrastructure investment, clean power and incentives in its updated climate strategy.",
+      "discussionPrompt": "When a big goal looks out of reach, do you prefer changing the plan, changing the deadline, or doubling down?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian",
         "Associated Press"
       ],
       "sourceUrls": [
-        "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+        "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
       ]
     },
     {
-      "title": "Markets digest AI jitters",
-      "summary": "U.S. stocks and bitcoin slipped as investors weighed warnings about AI-related encryption risks, while lower oil prices and economic data also shaped trading.",
-      "discussionPrompt": "When prices jump around, do you follow every headline or prefer to tune out the noise and think long term?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
-      ]
-    },
-    {
-      "title": "Europe weighs data-centre growth",
-      "summary": "A Guardian investigation says planned European AI data centres could sharply increase electricity demand and emissions, raising questions about how digital expansion and climate goals can coexist.",
-      "discussionPrompt": "If your town got a huge new data centre, what would you ask about first: jobs, power use, water, or something else?",
+      "title": "Barbados opens ancestral memorial",
+      "summary": "Barbados opened an ancestral memorial at Newton, the first phase of a heritage district planned to include archives, a museum and genealogical research facilities.",
+      "discussionPrompt": "What kind of local history deserves a bigger place in museums, schools, or public spaces?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution"
+        "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation"
       ]
     },
     {
-      "title": "Gaia maps the Milky Way",
-      "summary": "A new Gaia data release gives astronomers observations of 2.8 billion stars and other objects, helping them study potential planets, dormant black holes and the Milky Way's history.",
-      "discussionPrompt": "Would you rather explore a hidden corner of our galaxy or get a perfect map of every trail on Earth?",
+      "title": "Winter tradition meets forecasting",
+      "summary": "A Guardian weather feature explored St Lucy's Day traditions in Scandinavia, including folk beliefs that December weather can hint at the coming year.",
+      "discussionPrompt": "Do you have a family weather saying that you secretly trust, even though you know it is probably not scientific?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+        "https://www.theguardian.com/news/2026/dec/04/can-st-lucys-day-predict-the-weather-for-the-following-year"
       ]
     },
     {
-      "title": "AI heart-risk screening",
-      "summary": "England's health guidance recommends an AI tool that analyzes cardiac CT scans for hidden inflammation, aiming to help clinicians identify some long-term heart risks earlier.",
-      "discussionPrompt": "Where would you most welcome a careful AI helper: spotting health patterns, planning travel, or organizing a messy room?",
+      "title": "Wildlife photos circle the globe",
+      "summary": "This week's wildlife gallery highlighted grey seals, nesting owls, sharks and other animals, offering a small reminder of the variety of life sharing the planet.",
+      "discussionPrompt": "Which animal always improves your day when you spot one unexpectedly?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
-      ]
-    },
-    {
-      "title": "Lightning forecast raises questions",
-      "summary": "A new forecast reported by the Guardian says cloud-to-ground lightning could become much more common by century's end as the climate warms.",
-      "discussionPrompt": "What kind of weather makes you want to stay in and watch the sky: rain, snow, thunder, or a windy day?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/campaign/email/green-light"
-      ]
-    },
-    {
-      "title": "NSW forest policy proposal",
-      "summary": "New South Wales Labor says native forest logging would end by 2030 if it wins the election, pairing the proposal with protection for 1.5 million hectares of bushland.",
-      "discussionPrompt": "When a place is both a workplace and a wild space, what makes a compromise feel fair to you?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
-      ]
-    },
-    {
-      "title": "River swimming quality spotlight",
-      "summary": "The Guardian reports that most designated English river swimming spots received poor water-quality ratings, renewing attention on monitoring and clean-water efforts.",
-      "discussionPrompt": "What would make a local river or lake feel like a real community treasure to you?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
-      ]
-    },
-    {
-      "title": "Wildlife bridge opens in Los Angeles",
-      "summary": "The world's largest wildlife bridge has opened over a Los Angeles freeway, creating a new crossing for animals moving between habitats split by traffic.",
-      "discussionPrompt": "If you could build a crossing just for animals near any road, what creatures would you hope to help?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
-      ]
-    },
-    {
-      "title": "Beachgoers get bluebottle forecasts",
-      "summary": "An Australian forecasting app is helping beachgoers anticipate bluebottle activity, offering a practical way to plan safer, more comfortable days by the water.",
-      "discussionPrompt": "What tiny bit of local information would improve a day out most: weather, crowds, parking, or wildlife sightings?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
+        "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks"
       ]
     }
   ]
