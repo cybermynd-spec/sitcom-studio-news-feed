@@ -79,8 +79,7 @@
       "discussionPrompt": "When a big goal looks out of reach, do you prefer changing the plan, changing the deadline, or doubling down?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Guardian",
-        "Associated Press"
+        "The Guardian"
       ],
       "sourceUrls": [
         "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
