@@ -1,22 +1,58 @@
 {
-  "updatedUtc": "2026-12-04T15:46:35.088Z",
+  "updatedUtc": "2026-12-05T16:28:39Z",
   "topics": [
     {
-      "title": "UK data-centre power debate",
-      "summary": "An investigation found that proposed UK data centres could greatly increase electricity demand, prompting debate over how digital growth can fit alongside grid capacity and climate goals.",
-      "discussionPrompt": "If a giant data centre came to town, what would you ask about first: jobs, electricity, water, or something else?",
+      "title": "London march calls for AI rules",
+      "summary": "Demonstrators in London called for stronger AI regulation, reflecting broader public debate over how rapidly advancing systems should be governed.",
+      "discussionPrompt": "If you could make one simple rule for AI, would it be about safety, privacy, jobs, or something totally different?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+        "https://www.theguardian.com/technology/all"
       ]
     },
     {
-      "title": "OECD flags AI investment risk",
-      "summary": "The OECD raised its global growth outlook while warning that concentrated AI investment and unmet earnings expectations could create financial-market risks.",
-      "discussionPrompt": "When a new technology gets huge investment, what makes you feel it is genuinely useful rather than just fashionable?",
+      "title": "Flood-response funding debate",
+      "summary": "Fire chiefs in England said flood callouts have risen sharply over the past decade and urged more support for rescue preparedness.",
+      "discussionPrompt": "What makes a neighbourhood feel genuinely ready for bad weather: good warnings, helpful neighbours, sturdy infrastructure, or all three?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
+    },
+    {
+      "title": "Greek artefacts returned from Germany",
+      "summary": "Germany returned Stone Age artefacts taken from Greece by a Nazi official, adding to continuing efforts to address the legacy of wartime cultural theft.",
+      "discussionPrompt": "When an old object carries a complicated history, where do you think it belongs: a museum nearby, its original home, or somewhere shared?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/culture/all"
+      ]
+    },
+    {
+      "title": "Financial Times office dispute",
+      "summary": "Financial Times journalists escalated a dispute over a proposed four-day office return, with union members seeking outside conciliation.",
+      "discussionPrompt": "What makes an office day worth the commute for you: collaboration, good coffee, spontaneous chats, or a change of scenery?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/business/all"
+      ]
+    },
+    {
+      "title": "Markets react to mixed signals",
+      "summary": "The UK's FTSE 100 reached a record high while new data showed US employers shed jobs in November, illustrating how markets can move alongside uneven economic news.",
+      "discussionPrompt": "Do record markets make you feel optimistic, suspicious, or mostly curious about what people think will happen next?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
@@ -26,99 +62,63 @@
       ]
     },
     {
-      "title": "Electric vehicles gain UK share",
-      "summary": "Battery-electric vehicles reached a record 34.3% share of UK new-car sales in November, according to industry figures reported by the Guardian.",
-      "discussionPrompt": "What would make an electric car feel practical for your everyday life: charging, price, range, or something more surprising?",
+      "title": "Smartwatch design sparks health debate",
+      "summary": "Children's smartwatches with calorie counters prompted concern from advocates, renewing discussion about how wellness features are designed for younger users.",
+      "discussionPrompt": "Which gadget feature feels genuinely helpful, and which one would you happily remove because it just creates extra pressure?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+        "https://www.theguardian.com/technology/technology%2Btone/news"
       ]
     },
     {
-      "title": "Toronto preserves physical knowledge",
-      "summary": "The University of Toronto's Downsview facility now stores millions of books, films, maps and other artifacts, preserving material that may never be digitized.",
-      "discussionPrompt": "What physical object would you save in a time capsule to explain everyday life right now?",
+      "title": "AI heart-risk screening expands",
+      "summary": "NHS patients in England are set to be offered an AI-assisted test intended to identify heart-attack risk years earlier, alongside clinical care.",
+      "discussionPrompt": "Would you want an early-risk prediction from a health app, or would it only make sense after a calm chat with a clinician?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/books/2026/dec/04/canada-doomsday-vault-books-imax-reels-leonard-cohen-fedora"
+        "https://www.theguardian.com/technology/technology%2Bscience/science"
       ]
     },
     {
-      "title": "Chess title race tightens",
-      "summary": "Uzbek grandmaster Javokhir Sindarov held a two-point lead over Gukesh Dommaraju in the World Championship match in Geneva.",
-      "discussionPrompt": "Would you rather win by a clever surprise move or by patiently outlasting everyone else?",
+      "title": "Lightning forecast highlights climate risk",
+      "summary": "A new forecast reported that cloud-to-ground lightning could become more common as the climate warms, underscoring why local weather preparation still matters.",
+      "discussionPrompt": "What weather do you find most dramatic to watch from a safe window: thunder, snow, heavy rain, or wild wind?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/sport/2026/dec/04/chess-sindarov-stays-two-points-clear-of-gukesh-in-world-championship-race"
+        "https://www.theguardian.com/environment/environment%2Bscience/science"
       ]
     },
     {
-      "title": "Shipping climate levy talks",
-      "summary": "Countries meeting at the International Maritime Organization are debating a proposed levy on shipping emissions, with concerns that long-running plans could be delayed or weakened.",
-      "discussionPrompt": "If cargo ships had to get much cleaner, where do you think the cleverest solution would come from: fuel, design, or logistics?",
+      "title": "Beach app tracks bluebottles",
+      "summary": "An Australian forecasting tool is helping beachgoers anticipate bluebottle arrivals, showing how local data can make a familiar outdoor nuisance easier to avoid.",
+      "discussionPrompt": "What tiny bit of local information would improve a day out for you: wind, crowds, transit, wildlife, or snack lines?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
+        "https://www.theguardian.com/environment/environment%2Bscience/science"
       ]
     },
     {
-      "title": "Canada revises climate approach",
-      "summary": "Canada announced it expects to miss its 2030 emissions target while emphasizing infrastructure investment, clean power and incentives in its updated climate strategy.",
-      "discussionPrompt": "When a big goal looks out of reach, do you prefer changing the plan, changing the deadline, or doubling down?",
+      "title": "Tottenham prepare for derby test",
+      "summary": "Tottenham manager Roberto De Zerbi is preparing his side for a high-profile Arsenal match, with attention on both tactical style and the rivalry's energy.",
+      "discussionPrompt": "For a big rivalry game, do you prefer bold attacking football or a careful plan that makes everyone nervous until the final whistle?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
-      ]
-    },
-    {
-      "title": "Barbados opens ancestral memorial",
-      "summary": "Barbados opened an ancestral memorial at Newton, the first phase of a heritage district planned to include archives, a museum and genealogical research facilities.",
-      "discussionPrompt": "What kind of local history deserves a bigger place in museums, schools, or public spaces?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation"
-      ]
-    },
-    {
-      "title": "Winter tradition meets forecasting",
-      "summary": "A Guardian weather feature explored St Lucy's Day traditions in Scandinavia, including folk beliefs that December weather can hint at the coming year.",
-      "discussionPrompt": "Do you have a family weather saying that you secretly trust, even though you know it is probably not scientific?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/news/2026/dec/04/can-st-lucys-day-predict-the-weather-for-the-following-year"
-      ]
-    },
-    {
-      "title": "Wildlife photos circle the globe",
-      "summary": "This week's wildlife gallery highlighted grey seals, nesting owls, sharks and other animals, offering a small reminder of the variety of life sharing the planet.",
-      "discussionPrompt": "Which animal always improves your day when you spot one unexpectedly?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks"
+        "https://www.theguardian.com/theguardian/sport"
       ]
     }
   ]
