@@ -1,10 +1,70 @@
 {
-  "updatedUtc": "2026-12-05T16:28:39Z",
+  "updatedUtc": "2026-12-06T16:29:05.148Z",
   "topics": [
     {
-      "title": "London march calls for AI rules",
-      "summary": "Demonstrators in London called for stronger AI regulation, reflecting broader public debate over how rapidly advancing systems should be governed.",
-      "discussionPrompt": "If you could make one simple rule for AI, would it be about safety, privacy, jobs, or something totally different?",
+      "title": "UK AI rules remain under debate",
+      "summary": "Britain's business secretary rejected calls for a new AI law, arguing that access to cutting-edge systems developed abroad could be affected.",
+      "discussionPrompt": "If a new technology moves faster than rules can keep up, would you rather start with flexible guidance or a clear law right away?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/politics"
+      ]
+    },
+    {
+      "title": "Etsy sellers question AI policy",
+      "summary": "Some Etsy sellers are closing shops ahead of Christmas after new terms raised concerns that their work could be used to train AI systems.",
+      "discussionPrompt": "If an online marketplace used your creative work to improve its tools, what would make that feel fair to you?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+      ]
+    },
+    {
+      "title": "London explores restoring buried rivers",
+      "summary": "A growing movement in London is looking at bringing some buried waterways back to the surface, combining flood storage, green space and wildlife habitat.",
+      "discussionPrompt": "Would you rather see a forgotten city river turned into a park, a walking route, or a quiet place for wildlife?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight"
+      ]
+    },
+    {
+      "title": "Kashmir lake restoration faces a bigger test",
+      "summary": "Lotus flowers have returned to Kashmir's Wular Lake after restoration work, but researchers say wider ecosystem recovery remains uncertain.",
+      "discussionPrompt": "When a place starts looking healthier again, what signs would convince you that the whole ecosystem is really recovering?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/all"
+      ]
+    },
+    {
+      "title": "Australian heatwave risk rises",
+      "summary": "Heatwaves intensified in parts of Queensland and Western Australia as bushfire risk increased in Australia's south-east.",
+      "discussionPrompt": "What is your best low-tech strategy for getting through an unexpectedly hot day comfortably?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/all"
+      ]
+    },
+    {
+      "title": "AI safeguards move faster",
+      "summary": "Anthropic and OpenAI said they are speeding up implementation of AI safeguards, reflecting wider attention on how advanced systems are managed.",
+      "discussionPrompt": "Which sounds more reassuring to you: a clear safety checklist, independent testing, or a big red stop button?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
@@ -14,111 +74,51 @@
       ]
     },
     {
-      "title": "Flood-response funding debate",
-      "summary": "Fire chiefs in England said flood callouts have risen sharply over the past decade and urged more support for rescue preparedness.",
-      "discussionPrompt": "What makes a neighbourhood feel genuinely ready for bad weather: good warnings, helpful neighbours, sturdy infrastructure, or all three?",
+      "title": "Creatives debate AI and online markets",
+      "summary": "The Etsy dispute has renewed discussion about how online platforms can add AI features while protecting the work and choices of independent creators.",
+      "discussionPrompt": "Could an AI helper make selling handmade things easier without making the marketplace feel less personal?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
+        "https://www.theguardian.com/technology/all"
       ]
     },
     {
-      "title": "Greek artefacts returned from Germany",
-      "summary": "Germany returned Stone Age artefacts taken from Greece by a Nazi official, adding to continuing efforts to address the legacy of wartime cultural theft.",
-      "discussionPrompt": "When an old object carries a complicated history, where do you think it belongs: a museum nearby, its original home, or somewhere shared?",
+      "title": "Madrid palace opens after restoration",
+      "summary": "Madrid's Palacio del Capricho opened to the public for the first time after a rescue and restoration effort.",
+      "discussionPrompt": "If you could wander through one restored historic building after hours, would you pick a palace, theatre, library, or train station?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/culture/all"
+        "https://www.theguardian.com/world/all"
       ]
     },
     {
-      "title": "Financial Times office dispute",
-      "summary": "Financial Times journalists escalated a dispute over a proposed four-day office return, with union members seeking outside conciliation.",
-      "discussionPrompt": "What makes an office day worth the commute for you: collaboration, good coffee, spontaneous chats, or a change of scenery?",
+      "title": "Stone Age artefacts return to Greece",
+      "summary": "Germany returned Stone Age artefacts taken from Greece by a Nazi official, part of ongoing efforts to address cultural losses from wartime theft.",
+      "discussionPrompt": "What makes an old object more meaningful: where it was made, who cared for it, or the story it can still tell?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/business/all"
+        "https://www.theguardian.com/world/2026/dec/05/all"
       ]
     },
     {
-      "title": "Markets react to mixed signals",
-      "summary": "The UK's FTSE 100 reached a record high while new data showed US employers shed jobs in November, illustrating how markets can move alongside uneven economic news.",
-      "discussionPrompt": "Do record markets make you feel optimistic, suspicious, or mostly curious about what people think will happen next?",
+      "title": "England's football squad looks ahead",
+      "summary": "England's women's football team faces the challenge of blending experienced players with newer talent as preparations continue for the World Cup.",
+      "discussionPrompt": "On a team, do you like proven veterans setting the tone, fresh talent shaking things up, or a very deliberate mix?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
-      ]
-    },
-    {
-      "title": "Smartwatch design sparks health debate",
-      "summary": "Children's smartwatches with calorie counters prompted concern from advocates, renewing discussion about how wellness features are designed for younger users.",
-      "discussionPrompt": "Which gadget feature feels genuinely helpful, and which one would you happily remove because it just creates extra pressure?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/technology/technology%2Btone/news"
-      ]
-    },
-    {
-      "title": "AI heart-risk screening expands",
-      "summary": "NHS patients in England are set to be offered an AI-assisted test intended to identify heart-attack risk years earlier, alongside clinical care.",
-      "discussionPrompt": "Would you want an early-risk prediction from a health app, or would it only make sense after a calm chat with a clinician?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/technology/technology%2Bscience/science"
-      ]
-    },
-    {
-      "title": "Lightning forecast highlights climate risk",
-      "summary": "A new forecast reported that cloud-to-ground lightning could become more common as the climate warms, underscoring why local weather preparation still matters.",
-      "discussionPrompt": "What weather do you find most dramatic to watch from a safe window: thunder, snow, heavy rain, or wild wind?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Bscience/science"
-      ]
-    },
-    {
-      "title": "Beach app tracks bluebottles",
-      "summary": "An Australian forecasting tool is helping beachgoers anticipate bluebottle arrivals, showing how local data can make a familiar outdoor nuisance easier to avoid.",
-      "discussionPrompt": "What tiny bit of local information would improve a day out for you: wind, crowds, transit, wildlife, or snack lines?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Bscience/science"
-      ]
-    },
-    {
-      "title": "Tottenham prepare for derby test",
-      "summary": "Tottenham manager Roberto De Zerbi is preparing his side for a high-profile Arsenal match, with attention on both tactical style and the rivalry's energy.",
-      "discussionPrompt": "For a big rivalry game, do you prefer bold attacking football or a careful plan that makes everyone nervous until the final whistle?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/theguardian/sport"
+        "https://www.theguardian.com/tone/analysis"
       ]
     }
   ]
