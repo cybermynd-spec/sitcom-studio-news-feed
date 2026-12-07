@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-06T16:29:05.148Z",
+  "updatedUtc": "2026-12-07T16:09:55.099Z",
   "topics": [
     {
-      "title": "UK AI rules remain under debate",
-      "summary": "Britain's business secretary rejected calls for a new AI law, arguing that access to cutting-edge systems developed abroad could be affected.",
-      "discussionPrompt": "If a new technology moves faster than rules can keep up, would you rather start with flexible guidance or a clear law right away?",
+      "title": "Tesla and SpaceX end merger talks",
+      "summary": "Tesla and SpaceX ended talks on a proposed merger after they could not agree on valuation and other terms.",
+      "discussionPrompt": "If two huge companies teamed up, what would you hope they could do better together than apart?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/politics"
+        "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
       ]
     },
     {
-      "title": "Etsy sellers question AI policy",
-      "summary": "Some Etsy sellers are closing shops ahead of Christmas after new terms raised concerns that their work could be used to train AI systems.",
-      "discussionPrompt": "If an online marketplace used your creative work to improve its tools, what would make that feel fair to you?",
+      "title": "Golden Globe nominations arrive",
+      "summary": "The Golden Globe nominations were announced, with Christopher Nolan's The Odyssey leading the film field with nine nods.",
+      "discussionPrompt": "When a big awards list drops, do you root for the obvious favourite or the surprise pick?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything"
       ]
     },
     {
-      "title": "London explores restoring buried rivers",
-      "summary": "A growing movement in London is looking at bringing some buried waterways back to the surface, combining flood storage, green space and wildlife habitat.",
-      "discussionPrompt": "Would you rather see a forgotten city river turned into a park, a walking route, or a quiet place for wildlife?",
+      "title": "AI music labels face scrutiny",
+      "summary": "An industry report found AI-generated music with millions of plays was inconsistently labelled across major streaming platforms.",
+      "discussionPrompt": "Would you want every AI-made song clearly labelled, or does the listening experience matter more than its origin?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight"
+        "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
       ]
     },
     {
-      "title": "Kashmir lake restoration faces a bigger test",
-      "summary": "Lotus flowers have returned to Kashmir's Wular Lake after restoration work, but researchers say wider ecosystem recovery remains uncertain.",
-      "discussionPrompt": "When a place starts looking healthier again, what signs would convince you that the whole ecosystem is really recovering?",
+      "title": "Britain's grid issues supply alert",
+      "summary": "Britain's grid operator issued a precautionary power-supply alert, saying network constraints—not a customer outage risk—prompted the request for backup generation.",
+      "discussionPrompt": "What would make a power grid feel more reliable to you: more local generation, better connections, or smarter timing?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/all"
+        "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain"
       ]
     },
     {
-      "title": "Australian heatwave risk rises",
-      "summary": "Heatwaves intensified in parts of Queensland and Western Australia as bushfire risk increased in Australia's south-east.",
-      "discussionPrompt": "What is your best low-tech strategy for getting through an unexpectedly hot day comfortably?",
+      "title": "Warm December weather spans US",
+      "summary": "Central and eastern parts of the United States saw unusually warm early-December temperatures, with some southern areas nearing 30C.",
+      "discussionPrompt": "What is the most confusingly unseasonal weather you have ever experienced?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/all"
+        "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino"
       ]
     },
     {
-      "title": "AI safeguards move faster",
-      "summary": "Anthropic and OpenAI said they are speeding up implementation of AI safeguards, reflecting wider attention on how advanced systems are managed.",
-      "discussionPrompt": "Which sounds more reassuring to you: a clear safety checklist, independent testing, or a big red stop button?",
+      "title": "Beavers proposed for Wigan site",
+      "summary": "Conservation groups and Wigan council are consulting on reintroducing beavers to a former colliery landscape to support biodiversity and water management.",
+      "discussionPrompt": "If beavers moved into your neighbourhood, would you be excited, curious, or worried about the landscaping?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/technology/all"
+        "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"
       ]
     },
     {
-      "title": "Creatives debate AI and online markets",
-      "summary": "The Etsy dispute has renewed discussion about how online platforms can add AI features while protecting the work and choices of independent creators.",
-      "discussionPrompt": "Could an AI helper make selling handmade things easier without making the marketplace feel less personal?",
+      "title": "Norway's Christmas tree tradition continues",
+      "summary": "Oslo's annual spruce gift to London lit up Trafalgar Square, while foresters highlighted growing pressure from bark beetles and drought.",
+      "discussionPrompt": "Which community tradition would you happily keep going for another hundred years?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/technology/all"
+        "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"
       ]
     },
     {
-      "title": "Madrid palace opens after restoration",
-      "summary": "Madrid's Palacio del Capricho opened to the public for the first time after a rescue and restoration effort.",
-      "discussionPrompt": "If you could wander through one restored historic building after hours, would you pick a palace, theatre, library, or train station?",
+      "title": "UK plans to retire paper shares",
+      "summary": "The UK Treasury says paper share certificates will stop being legal tender in December 2027 as markets shift toward digital records.",
+      "discussionPrompt": "Which old-fashioned paper item would you actually miss if everything went fully digital?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/world/all"
+        "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets"
       ]
     },
     {
-      "title": "Stone Age artefacts return to Greece",
-      "summary": "Germany returned Stone Age artefacts taken from Greece by a Nazi official, part of ongoing efforts to address cultural losses from wartime theft.",
-      "discussionPrompt": "What makes an old object more meaningful: where it was made, who cared for it, or the story it can still tell?",
+      "title": "Stonehenge opens to wedding plans",
+      "summary": "English Heritage will offer four couples the chance to hold civil weddings inside Stonehenge from next spring.",
+      "discussionPrompt": "If you could attend a celebration at any historic site, where would you choose?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/world/2026/dec/05/all"
+        "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings"
       ]
     },
     {
-      "title": "England's football squad looks ahead",
-      "summary": "England's women's football team faces the challenge of blending experienced players with newer talent as preparations continue for the World Cup.",
-      "discussionPrompt": "On a team, do you like proven veterans setting the tone, fresh talent shaking things up, or a very deliberate mix?",
+      "title": "Napoleon's sabre heads to auction",
+      "summary": "A sabre worn by Napoleon at the 1800 Battle of Marengo is set for auction in Paris, with conditions requiring it to remain in France.",
+      "discussionPrompt": "Should important historical objects stay near where their story happened, even when collectors elsewhere want them?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Guardian"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/tone/analysis"
+        "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
       ]
     }
   ]
