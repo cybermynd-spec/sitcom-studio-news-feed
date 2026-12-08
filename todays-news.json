@@ -1,125 +1,85 @@
 {
-  "updatedUtc": "2026-12-07T16:09:55.099Z",
+  "updatedUtc": "2026-12-08T15:32:42Z",
   "topics": [
     {
       "title": "Tesla and SpaceX end merger talks",
-      "summary": "Tesla and SpaceX ended talks on a proposed merger after they could not agree on valuation and other terms.",
-      "discussionPrompt": "If two huge companies teamed up, what would you hope they could do better together than apart?",
+      "summary": "Tesla and SpaceX have ended proposed merger talks after failing to settle valuation and other deal terms.",
+      "discussionPrompt": "If two giant companies teamed up, what would you want them to make easier or more interesting?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"]
     },
     {
-      "title": "Golden Globe nominations arrive",
-      "summary": "The Golden Globe nominations were announced, with Christopher Nolan's The Odyssey leading the film field with nine nods.",
-      "discussionPrompt": "When a big awards list drops, do you root for the obvious favourite or the surprise pick?",
+      "title": "The Odyssey leads Golden Globe nominations",
+      "summary": "Christopher Nolan's The Odyssey received nine Golden Globe nominations, while Beef led the television field.",
+      "discussionPrompt": "When awards season starts, do you cheer for the obvious favourite or the surprise underdog?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/c56d8ef1fead963aff11f923a10d2474"]
     },
     {
-      "title": "AI music labels face scrutiny",
-      "summary": "An industry report found AI-generated music with millions of plays was inconsistently labelled across major streaming platforms.",
-      "discussionPrompt": "Would you want every AI-made song clearly labelled, or does the listening experience matter more than its origin?",
+      "title": "NASA shares Roman telescope's first images",
+      "summary": "NASA released the first images from the Nancy Grace Roman Space Telescope, beginning its mission to map the cosmos and study dark energy.",
+      "discussionPrompt": "If you could point a space telescope anywhere, what would you be most curious to see?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"]
     },
     {
-      "title": "Britain's grid issues supply alert",
-      "summary": "Britain's grid operator issued a precautionary power-supply alert, saying network constraints—not a customer outage risk—prompted the request for backup generation.",
-      "discussionPrompt": "What would make a power grid feel more reliable to you: more local generation, better connections, or smarter timing?",
+      "title": "UK considers wider online limits for under-16s",
+      "summary": "Proposals in Britain could restrict under-16s from accessing up to 150 online services, extending beyond social media.",
+      "discussionPrompt": "Which online spaces feel genuinely useful for teenagers, and which ones would you redesign first?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"]
     },
     {
-      "title": "Warm December weather spans US",
-      "summary": "Central and eastern parts of the United States saw unusually warm early-December temperatures, with some southern areas nearing 30C.",
-      "discussionPrompt": "What is the most confusingly unseasonal weather you have ever experienced?",
+      "title": "Streaming platforms face AI music labelling questions",
+      "summary": "A report found AI-generated music with millions of plays was inconsistently labelled across major streaming services.",
+      "discussionPrompt": "Would clear AI labels change what you listen to, or would the sound matter more than the origin?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"]
     },
     {
-      "title": "Beavers proposed for Wigan site",
-      "summary": "Conservation groups and Wigan council are consulting on reintroducing beavers to a former colliery landscape to support biodiversity and water management.",
+      "title": "Beavers proposed for former industrial land in Wigan",
+      "summary": "Conservation groups and Wigan council are exploring whether beavers could return to a former colliery landscape to support habitat and water management.",
       "discussionPrompt": "If beavers moved into your neighbourhood, would you be excited, curious, or worried about the landscaping?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"]
     },
     {
-      "title": "Norway's Christmas tree tradition continues",
-      "summary": "Oslo's annual spruce gift to London lit up Trafalgar Square, while foresters highlighted growing pressure from bark beetles and drought.",
+      "title": "London's Norwegian Christmas tree highlights forest pressures",
+      "summary": "Oslo's annual spruce gift to Trafalgar Square continues a long tradition while foresters watch threats from bark beetles and drought.",
       "discussionPrompt": "Which community tradition would you happily keep going for another hundred years?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"]
     },
     {
-      "title": "UK plans to retire paper shares",
-      "summary": "The UK Treasury says paper share certificates will stop being legal tender in December 2027 as markets shift toward digital records.",
-      "discussionPrompt": "Which old-fashioned paper item would you actually miss if everything went fully digital?",
+      "title": "FA Cup draw gives smaller clubs big fixtures",
+      "summary": "Barrow and Exeter were drawn against Premier League opponents in the FA Cup third round, setting up high-profile January matches.",
+      "discussionPrompt": "What makes a classic underdog story satisfying: the surprise, the teamwork, or seeing a giant get nervous?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/theguardian/sport"]
     },
     {
-      "title": "Stonehenge opens to wedding plans",
-      "summary": "English Heritage will offer four couples the chance to hold civil weddings inside Stonehenge from next spring.",
-      "discussionPrompt": "If you could attend a celebration at any historic site, where would you choose?",
+      "title": "Jeff Bezos group approved for Liverpool minority stake",
+      "summary": "A consortium including Jeff Bezos was approved to buy a minority stake in Liverpool, adding a major investor to the club's ownership picture.",
+      "discussionPrompt": "When a famous investor joins a sports club, what should fans care about most: ambition, stability, or local connection?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/theguardian/sport"]
     },
     {
-      "title": "Napoleon's sabre heads to auction",
-      "summary": "A sabre worn by Napoleon at the 1800 Battle of Marengo is set for auction in Paris, with conditions requiring it to remain in France.",
-      "discussionPrompt": "Should important historical objects stay near where their story happened, even when collectors elsewhere want them?",
+      "title": "Geminid meteor shower approaches",
+      "summary": "Skywatchers are preparing for the Geminid meteor shower, expected to appear around the constellation Gemini in December.",
+      "discussionPrompt": "Would you stay up late to watch a meteor shower, or would you rather catch the highlights the next day?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/science/all"]
     }
   ]
 }
