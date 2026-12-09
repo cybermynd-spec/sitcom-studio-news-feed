@@ -1,85 +1,85 @@
 {
-  "updatedUtc": "2026-12-08T15:32:42Z",
+  "updatedUtc": "2026-12-09T16:23:42Z",
   "topics": [
     {
-      "title": "Tesla and SpaceX end merger talks",
-      "summary": "Tesla and SpaceX have ended proposed merger talks after failing to settle valuation and other deal terms.",
-      "discussionPrompt": "If two giant companies teamed up, what would you want them to make easier or more interesting?",
+      "title": "Italy and NASA plan lunar living quarters",
+      "summary": "Italy's space agency and NASA agreed to develop a pressurised lunar habitat, with a planned base intended to support longer astronaut stays at the moon's south pole.",
+      "discussionPrompt": "If you had to design one room for a moon base, what would make it feel a little more like home?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"]
+      "sourceUrls": ["https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal"]
     },
     {
-      "title": "The Odyssey leads Golden Globe nominations",
-      "summary": "Christopher Nolan's The Odyssey received nine Golden Globe nominations, while Beef led the television field.",
-      "discussionPrompt": "When awards season starts, do you cheer for the obvious favourite or the surprise underdog?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/c56d8ef1fead963aff11f923a10d2474"]
-    },
-    {
-      "title": "NASA shares Roman telescope's first images",
-      "summary": "NASA released the first images from the Nancy Grace Roman Space Telescope, beginning its mission to map the cosmos and study dark energy.",
-      "discussionPrompt": "If you could point a space telescope anywhere, what would you be most curious to see?",
+      "title": "Open-weight AI raises cybersecurity questions",
+      "summary": "The UK AI Security Institute said an openly available Chinese model matched a restricted US model in simulated cyberattack tests, renewing debate about safeguards and access.",
+      "discussionPrompt": "When a powerful tool becomes widely available, what matters most: openness, guardrails, or teaching people how to use it well?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"]
+      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"]
     },
     {
-      "title": "UK considers wider online limits for under-16s",
-      "summary": "Proposals in Britain could restrict under-16s from accessing up to 150 online services, extending beyond social media.",
-      "discussionPrompt": "Which online spaces feel genuinely useful for teenagers, and which ones would you redesign first?",
+      "title": "Short activity bursts studied for brain health",
+      "summary": "A study linked brief vigorous everyday activity with lower dementia risk, though researchers stressed that the observational findings do not prove cause and effect.",
+      "discussionPrompt": "What tiny bit of movement could fit naturally into an ordinary day without turning life into a fitness challenge?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"]
+      "sourceUrls": ["https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study"]
     },
     {
-      "title": "Streaming platforms face AI music labelling questions",
-      "summary": "A report found AI-generated music with millions of plays was inconsistently labelled across major streaming services.",
-      "discussionPrompt": "Would clear AI labels change what you listen to, or would the sound matter more than the origin?",
+      "title": "Carbon Majors data shows record emissions",
+      "summary": "New analysis said emissions tied to fossil-fuel producers reached a record in 2025, with coal and gas growth offsetting a small decline in oil-related emissions.",
+      "discussionPrompt": "What everyday change feels most realistic for making energy use cleaner without making life harder?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"]
+      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/09/global-carbon-emissions-fossil-fuel-companies-hit-record-high-last-year-data-shows"]
     },
     {
-      "title": "Beavers proposed for former industrial land in Wigan",
-      "summary": "Conservation groups and Wigan council are exploring whether beavers could return to a former colliery landscape to support habitat and water management.",
-      "discussionPrompt": "If beavers moved into your neighbourhood, would you be excited, curious, or worried about the landscaping?",
+      "title": "Woolworths online shopping remains disrupted",
+      "summary": "Australia's Woolworths said it could not yet say when online shopping would resume after a second cyberattack in a week.",
+      "discussionPrompt": "If your usual online shop suddenly vanished for a week, what old-school backup plan would you actually enjoy using?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"]
+      "sourceUrls": ["https://www.theguardian.com/australia-news/2026/dec/09/woolworths-online-shopping-cyber-attack"]
     },
     {
-      "title": "London's Norwegian Christmas tree highlights forest pressures",
-      "summary": "Oslo's annual spruce gift to Trafalgar Square continues a long tradition while foresters watch threats from bark beetles and drought.",
-      "discussionPrompt": "Which community tradition would you happily keep going for another hundred years?",
+      "title": "Australia debates building-code changes",
+      "summary": "Housing advocates warned proposed Australian building-code changes meant to speed construction could produce hotter homes and higher energy bills for some residents.",
+      "discussionPrompt": "If you could improve one thing about the place you live, would you pick comfort, lower bills, or a clever shared space?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"]
+      "sourceUrls": ["https://www.theguardian.com/australia-news/2026/dec/09/australia-building-code-energy-efficiency-accessibility"]
     },
     {
-      "title": "FA Cup draw gives smaller clubs big fixtures",
-      "summary": "Barrow and Exeter were drawn against Premier League opponents in the FA Cup third round, setting up high-profile January matches.",
-      "discussionPrompt": "What makes a classic underdog story satisfying: the surprise, the teamwork, or seeing a giant get nervous?",
+      "title": "Melrose receives a major buyout approach",
+      "summary": "British aerospace and automotive supplier Melrose received an £8.8bn buyout proposal, putting the former takeover specialist in the unusual position of being a target.",
+      "discussionPrompt": "When a familiar company gets a new owner, what do you hope stays exactly the same?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/theguardian/sport"]
+      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/09/melrose-buyout-bid"]
     },
     {
-      "title": "Jeff Bezos group approved for Liverpool minority stake",
-      "summary": "A consortium including Jeff Bezos was approved to buy a minority stake in Liverpool, adding a major investor to the club's ownership picture.",
-      "discussionPrompt": "When a famous investor joins a sports club, what should fans care about most: ambition, stability, or local connection?",
+      "title": "Mark Leckey chosen for Venice Biennale",
+      "summary": "Artist Mark Leckey will represent Britain at the 2028 Venice Biennale, bringing his work on pop culture, technology and collective memory to the national pavilion.",
+      "discussionPrompt": "If you were curating a room to represent your country, what ordinary object would absolutely deserve a spot?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/theguardian/sport"]
+      "sourceUrls": ["https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-represent-britain-2028-venice-biennale"]
     },
     {
-      "title": "Geminid meteor shower approaches",
-      "summary": "Skywatchers are preparing for the Geminid meteor shower, expected to appear around the constellation Gemini in December.",
-      "discussionPrompt": "Would you stay up late to watch a meteor shower, or would you rather catch the highlights the next day?",
+      "title": "TikTok ads face scrutiny over AI study claims",
+      "summary": "UK advertising regulators banned nine influencer ads on TikTok that promoted AI study tools with claims relating to exam performance.",
+      "discussionPrompt": "Would you trust an AI study helper more if it made learning fun, or if it showed exactly how it reached an answer?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/science/all"]
+      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/09/tiktok-ai-study-tools-influencer-ads-banned"]
+    },
+    {
+      "title": "New data-centre plan draws attention in east London",
+      "summary": "A proposed data centre in east London is set to be financed through a crypto firm, highlighting how AI-era infrastructure is reshaping investment and local planning debates.",
+      "discussionPrompt": "Would you rather have a new high-tech building nearby for jobs and services, or keep more open space? What would sway you?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/uk-news/2026/dec/09/east-london-datacentre-crypto-firm"]
     }
   ]
 }
