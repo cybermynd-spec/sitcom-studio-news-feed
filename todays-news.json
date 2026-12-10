@@ -1,85 +1,85 @@
 {
-  "updatedUtc": "2026-12-09T16:23:42Z",
+  "updatedUtc": "2026-12-10T17:10:00Z",
   "topics": [
     {
-      "title": "Italy and NASA plan lunar living quarters",
-      "summary": "Italy's space agency and NASA agreed to develop a pressurised lunar habitat, with a planned base intended to support longer astronaut stays at the moon's south pole.",
-      "discussionPrompt": "If you had to design one room for a moon base, what would make it feel a little more like home?",
+      "title": "Unemployment portals face AI-driven fraud attempts",
+      "summary": "At least seven U.S. states temporarily took unemployment websites offline amid suspected AI-assisted fraud attempts, according to an official cited by AP.",
+      "discussionPrompt": "If an important website suddenly went offline to stop scams, would you feel more reassured or more frustrated? What backup option would help?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e"]
     },
     {
-      "title": "Open-weight AI raises cybersecurity questions",
-      "summary": "The UK AI Security Institute said an openly available Chinese model matched a restricted US model in simulated cyberattack tests, renewing debate about safeguards and access.",
-      "discussionPrompt": "When a powerful tool becomes widely available, what matters most: openness, guardrails, or teaching people how to use it well?",
+      "title": "Inflation remains a household concern",
+      "summary": "U.S. consumer prices were 3.7% higher than a year earlier in November. Lower gasoline prices helped, while food and rent costs continued to pressure budgets.",
+      "discussionPrompt": "When prices feel unpredictable, what small habit helps you keep everyday spending from becoming a constant headache?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/91b06fd7c2ed9c66f1bc146f8c0138eb"]
     },
     {
-      "title": "Short activity bursts studied for brain health",
-      "summary": "A study linked brief vigorous everyday activity with lower dementia risk, though researchers stressed that the observational findings do not prove cause and effect.",
-      "discussionPrompt": "What tiny bit of movement could fit naturally into an ordinary day without turning life into a fitness challenge?",
+      "title": "Wall Street drops after inflation report",
+      "summary": "U.S. stocks fell sharply after inflation data reinforced expectations of further interest-rate increases, with major indexes pulled lower by a broad market selloff.",
+      "discussionPrompt": "Do you pay more attention to economic headlines when markets move fast, or does it all feel too far away from ordinary life?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/2a6a615c765132b891b83eb692974919"]
     },
     {
-      "title": "Carbon Majors data shows record emissions",
-      "summary": "New analysis said emissions tied to fossil-fuel producers reached a record in 2025, with coal and gas growth offsetting a small decline in oil-related emissions.",
-      "discussionPrompt": "What everyday change feels most realistic for making energy use cleaner without making life harder?",
+      "title": "Nvidia chief returns to Capitol Hill",
+      "summary": "Nvidia CEO Jensen Huang was expected to meet lawmakers as scrutiny continued over advanced AI chips reaching China and the related national-security questions.",
+      "discussionPrompt": "When new technology spreads globally, who should set the rules first: companies, governments, or the people using it?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment/2026/dec/09/global-carbon-emissions-fossil-fuel-companies-hit-record-high-last-year-data-shows"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/80e060ae08258803638e588ab1c1a921"]
     },
     {
-      "title": "Woolworths online shopping remains disrupted",
-      "summary": "Australia's Woolworths said it could not yet say when online shopping would resume after a second cyberattack in a week.",
-      "discussionPrompt": "If your usual online shop suddenly vanished for a week, what old-school backup plan would you actually enjoy using?",
+      "title": "Israel's parliament weighs a new coalition",
+      "summary": "Israel's parliament debated whether to approve an opposition-led coalition proposed by Gadi Eisenkot, a vote that could bring a change in government.",
+      "discussionPrompt": "Coalition governments sound like a group project on a huge scale. What is the hardest part of getting very different people to cooperate?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/australia-news/2026/dec/09/woolworths-online-shopping-cyber-attack"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/1c3b9f1c064a12c1201854726bd83789"]
     },
     {
-      "title": "Australia debates building-code changes",
-      "summary": "Housing advocates warned proposed Australian building-code changes meant to speed construction could produce hotter homes and higher energy bills for some residents.",
-      "discussionPrompt": "If you could improve one thing about the place you live, would you pick comfort, lower bills, or a clever shared space?",
+      "title": "Canada outlines its North Star strategy",
+      "summary": "Canada launched a new foreign-policy framework focused on strategic autonomy, resilient institutions and diversified partnerships in a changing global environment.",
+      "discussionPrompt": "If a country wants to be more self-reliant while staying connected to friends, what balance would you try to strike?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/australia-news/2026/dec/09/australia-building-code-energy-efficiency-accessibility"]
+      "sourceNames": ["Global Affairs Canada"],
+      "sourceUrls": ["https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html"]
     },
     {
-      "title": "Melrose receives a major buyout approach",
-      "summary": "British aerospace and automotive supplier Melrose received an £8.8bn buyout proposal, putting the former takeover specialist in the unusual position of being a target.",
-      "discussionPrompt": "When a familiar company gets a new owner, what do you hope stays exactly the same?",
+      "title": "Airbus switch review prompts safety questions",
+      "summary": "New Zealand investigators said a fire-control switch design in thousands of Airbus aircraft warrants further action after an engine shutdown during a 2024 flight.",
+      "discussionPrompt": "What makes you trust a complicated system more: regular inspections, clear explanations, or knowing someone can quickly fix a problem?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/09/melrose-buyout-bid"]
+      "sourceNames": ["New Zealand Transport Accident Investigation Commission"],
+      "sourceUrls": ["https://taic.org.nz/sites/default/files/reports/2026-12/AO-2024-007%20Final%20Report.pdf"]
     },
     {
-      "title": "Mark Leckey chosen for Venice Biennale",
-      "summary": "Artist Mark Leckey will represent Britain at the 2028 Venice Biennale, bringing his work on pop culture, technology and collective memory to the national pavilion.",
-      "discussionPrompt": "If you were curating a room to represent your country, what ordinary object would absolutely deserve a spot?",
+      "title": "North Korea conducts another missile launch",
+      "summary": "South Korea said North Korea fired several ballistic missiles toward the sea for a second day, as regional officials continued to monitor the situation.",
+      "discussionPrompt": "When international tensions make the news, what kind of calm, practical information do you wish reporters explained more often?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-represent-britain-2028-venice-biennale"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/08f76b191dc72a9a1fd33fee04b91cbd"]
     },
     {
-      "title": "TikTok ads face scrutiny over AI study claims",
-      "summary": "UK advertising regulators banned nine influencer ads on TikTok that promoted AI study tools with claims relating to exam performance.",
-      "discussionPrompt": "Would you trust an AI study helper more if it made learning fun, or if it showed exactly how it reached an answer?",
+      "title": "Mortgage rates edge higher again",
+      "summary": "The average U.S. 30-year mortgage rate rose to 7.23%, adding pressure for prospective homebuyers while affordability remains a major challenge.",
+      "discussionPrompt": "If you were choosing a place to live, would you compromise first on size, location, or having a little outdoor space?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/09/tiktok-ai-study-tools-influencer-ads-banned"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/d59424125d18ad1aaad0fc9d27d41c09"]
     },
     {
-      "title": "New data-centre plan draws attention in east London",
-      "summary": "A proposed data centre in east London is set to be financed through a crypto firm, highlighting how AI-era infrastructure is reshaping investment and local planning debates.",
-      "discussionPrompt": "Would you rather have a new high-tech building nearby for jobs and services, or keep more open space? What would sway you?",
+      "title": "Jobless claims remain historically low",
+      "summary": "U.S. applications for unemployment benefits rose to 193,000, but layoffs remained uncommon despite broader uncertainty around household costs and the economy.",
+      "discussionPrompt": "What makes a job feel genuinely secure: good pay, flexible time, kind coworkers, or learning skills that travel with you?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/uk-news/2026/dec/09/east-london-datacentre-crypto-firm"]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/57c2ce4acca0952c9fe9d0dfcdb2fe07"]
     }
   ]
 }
