@@ -1,85 +1,126 @@
 {
-  "updatedUtc": "2026-12-11T16:44:20Z",
+  "updatedUtc": "2026-12-12T15:24:14.722Z",
   "topics": [
     {
-      "title": "Shipping security is watched in the Gulf of Aden",
-      "summary": "A tanker reported being fired on by a small boat in the Gulf of Aden, according to a British maritime monitor. The crew and ship were reported safe.",
-      "discussionPrompt": "When a major shipping route makes the news, do you picture the big global supply chain or just wonder whether it will affect everyday prices?",
+      "title": "US Senate advances a short-term funding bill",
+      "summary": "The US Senate passed a stopgap spending bill intended to keep the federal government open, sending it to President Trump. The measure buys time while lawmakers continue negotiating longer-term funding.",
+      "discussionPrompt": "When a group keeps using short-term fixes to meet a deadline, does that feel practical to you—or like postponing the real conversation?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/f03f37209ff8d72b30ebb10b2fc0210a"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
+      ]
     },
     {
-      "title": "Israel has a new prime minister",
-      "summary": "Gadi Eisenkot won a parliamentary confidence vote and became Israel's new prime minister, replacing Benjamin Netanyahu. Leaders abroad sent congratulations as his government begins work.",
-      "discussionPrompt": "A change of leadership can feel like resetting a whole group project. What is the first practical thing a new leader should try to improve?",
+      "title": "Holiday shoppers watch inflation and retail data",
+      "summary": "New US inflation and retail-sales figures are due as holiday shopping accelerates. Economists and households are watching whether prices and borrowing costs keep shaping seasonal spending.",
+      "discussionPrompt": "When you shop for the holidays, are you a careful price-comparer, a last-minute improviser, or someone who avoids the whole thing?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/f03f37209ff8d72b30ebb10b2fc0210a"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/26b590982dc0455d7c0813827d0d0ab2"
+      ]
     },
     {
-      "title": "UK investigates reported passport-data exposure",
-      "summary": "The UK is investigating claims that security flaws in several countries' immigration systems exposed travel and passport information, including data involving public figures.",
-      "discussionPrompt": "Do you ever think about how many organizations hold pieces of your personal data? What would make you feel more in control of it?",
+      "title": "Cybersecurity review follows AI-enabled attacks",
+      "summary": "President Trump ordered a federal cybersecurity review as states report attacks that use artificial intelligence. The move spotlights how public services are adapting to faster-changing digital threats.",
+      "discussionPrompt": "What is one everyday online habit that makes you feel genuinely safer, even if it is a little inconvenient?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/29551f3dce15430cab197919bfaa04f6"
+      ]
     },
     {
-      "title": "BAE receives long-term RAF support contract",
-      "summary": "BAE Systems won a £3.9bn, 10-year contract to maintain and support the Royal Air Force's Typhoon fleet, with the company saying it supports 1,200 UK defence jobs.",
-      "discussionPrompt": "A ten-year maintenance contract is a serious commitment. Would you rather invest in keeping proven equipment reliable or always chase the newest version?",
+      "title": "Colorado River cities pursue conservation plans",
+      "summary": "Cities are expanding conservation efforts while a durable agreement for the Colorado River remains unresolved. The story highlights how places sharing one resource can plan together under long-term pressure.",
+      "discussionPrompt": "If a neighborhood had to save water together, what small change would be easiest for everyone to actually stick with?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/a6a1fe585b9c7ee45b8471a8512c57bd"
+      ]
     },
     {
-      "title": "Oil prices fall on de-escalation hopes",
-      "summary": "Oil prices dropped to their lowest level since August as markets reacted to hopes of reduced conflict in the Middle East, while investors also watched interest-rate expectations.",
-      "discussionPrompt": "When fuel prices shift, do you notice right away at the pump, or only when someone else brings it up?",
+      "title": "Markets close out a volatile week",
+      "summary": "Major US stock indexes finished the week with investors weighing inflation, interest-rate expectations and technology shares. Market moves can influence retirement accounts even when daily routines feel unchanged.",
+      "discussionPrompt": "Do market headlines make you curious, bored, or oddly nervous—even if you do not trade anything yourself?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+      ]
     },
     {
-      "title": "Japan deploys missiles in Hokkaido",
-      "summary": "Japan's defence ministry says a long-range missile system began operating in Hokkaido. Russia criticized the deployment, while Japan described it as a deterrence measure.",
-      "discussionPrompt": "Countries often call military upgrades 'deterrence.' Does that word make the idea sound clearer to you, or still pretty complicated?",
+      "title": "India tightens rules for new messaging accounts",
+      "summary": "India says new messaging-app accounts will need to be linked to a phone SIM card from January 1, framing the policy as a fraud-prevention measure. Privacy and access questions remain part of the debate.",
+      "discussionPrompt": "Would extra identity checks make you trust a messaging app more, or would they mostly feel like another hurdle?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
+      ]
     },
     {
-      "title": "UK stores compete over cheap Christmas dinners",
-      "summary": "British supermarkets have pushed the advertised cost of a traditional Christmas dinner to just over £1 per person, prompting debate over aggressive discounting and supplier pressure.",
-      "discussionPrompt": "A holiday meal for about a pound per person sounds wild. What is one dish you would absolutely refuse to cheap out on?",
+      "title": "Airline payment data breach affects customers",
+      "summary": "Virgin Atlantic said roughly 100 customers were affected by a payment-data breach at a provider, according to a report. It is another reminder that a company can be affected through a partner.",
+      "discussionPrompt": "When a service you use has a data breach, what is the first thing you would check or change?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi"]
+      "sourceNames": [
+        "Reuters",
+        "Financial Times"
+      ],
+      "sourceUrls": [
+        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
+      ]
     },
     {
-      "title": "Rugby concussion lawsuits are struck out",
-      "summary": "A London court struck out claims by more than 500 former rugby players against governing bodies after a ruling about medical-record disclosure. Appeals remain possible.",
-      "discussionPrompt": "Sports are exciting, but rules keep evolving around player welfare. What change has made a game feel safer without making it less fun?",
+      "title": "Belgium's governing coalition faces a reset",
+      "summary": "Belgium's government collapsed and Prime Minister Bart De Wever resigned, Reuters reported. Coalition changes can turn into long stretches of negotiation before a new governing arrangement emerges.",
+      "discussionPrompt": "If a team cannot agree on a plan, is it better to keep negotiating or start over with a new mix of people?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian", "Reuters"],
-      "sourceUrls": ["https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
+      ]
     },
     {
-      "title": "Thames Water's restructuring fees draw scrutiny",
-      "summary": "Thames Water says it spent £438.4m on exceptional professional and finance costs related to its recapitalisation effort, renewing arguments about how a troubled utility should be stabilized.",
-      "discussionPrompt": "If a public utility is in trouble, what matters most to you: lower bills, better service, cleaner waterways, or a solid long-term plan?",
+      "title": "Catalan separatist leader returns to Spain",
+      "summary": "Carles Puigdemont returned to Spain after nine years abroad following an amnesty ruling, Reuters reported. His return may reshape the conversation around Catalonia's separatist movement.",
+      "discussionPrompt": "When an old political story returns after years away, do you think people see it with fresh eyes or fall back into old arguments?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://d3ahdtrm1vsak0.cloudfront.net/news/world/"
+      ]
     },
     {
-      "title": "AI's economic impact remains a live debate",
-      "summary": "A new analysis considers how artificial intelligence could reshape who benefits from economic growth, focusing attention on wages, ownership and the rules surrounding new technology.",
-      "discussionPrompt": "If AI makes some work faster, what would you hope society does with the extra value: shorter workweeks, better services, or something else?",
+      "title": "A Kyiv developer turns air-defence ideas into a game",
+      "summary": "A Ukrainian developer created a computer game inspired by the complicated work of defending Kyiv's skies, Reuters reported. The project raises questions about how games can explain difficult systems.",
+      "discussionPrompt": "Can a game help people understand a complicated real-world system, or does turning it into play always leave out something important?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"]
+      "sourceNames": [
+        "Reuters"
+      ],
+      "sourceUrls": [
+        "https://d3ahdtrm1vsak0.cloudfront.net/news/world/"
+      ]
     }
   ]
 }
