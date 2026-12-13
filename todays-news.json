@@ -1,126 +1,85 @@
 {
-  "updatedUtc": "2026-12-12T15:24:14.722Z",
+  "updatedUtc": "2026-12-13T16:38:06.741Z",
   "topics": [
     {
-      "title": "US Senate advances a short-term funding bill",
-      "summary": "The US Senate passed a stopgap spending bill intended to keep the federal government open, sending it to President Trump. The measure buys time while lawmakers continue negotiating longer-term funding.",
-      "discussionPrompt": "When a group keeps using short-term fixes to meet a deadline, does that feel practical to you—or like postponing the real conversation?",
+      "title": "G20 preparations put US-China ties in focus",
+      "summary": "US President Donald Trump and Chinese President Xi Jinping are expected to meet during the upcoming G20 gathering, as both governments try to steady a relationship strained by technology and trade disputes.",
+      "discussionPrompt": "If two people have a complicated history but need to work together, what makes a meeting feel productive instead of awkward?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"]
     },
     {
-      "title": "Holiday shoppers watch inflation and retail data",
-      "summary": "New US inflation and retail-sales figures are due as holiday shopping accelerates. Economists and households are watching whether prices and borrowing costs keep shaping seasonal spending.",
-      "discussionPrompt": "When you shop for the holidays, are you a careful price-comparer, a last-minute improviser, or someone who avoids the whole thing?",
+      "title": "Vietnam trade deal expected at G20",
+      "summary": "The White House says a trade deal with Vietnam is expected during the G20 summit, alongside meetings with several world leaders. Trade agreements can shape prices, jobs and supply chains far from the negotiating table.",
+      "discussionPrompt": "When you hear about a trade deal, what everyday thing do you imagine it might affect first: groceries, gadgets, jobs, or something else?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/26b590982dc0455d7c0813827d0d0ab2"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"]
     },
     {
-      "title": "Cybersecurity review follows AI-enabled attacks",
-      "summary": "President Trump ordered a federal cybersecurity review as states report attacks that use artificial intelligence. The move spotlights how public services are adapting to faster-changing digital threats.",
-      "discussionPrompt": "What is one everyday online habit that makes you feel genuinely safer, even if it is a little inconvenient?",
+      "title": "US government funding deadline moves to March",
+      "summary": "President Trump signed legislation that keeps most federal agencies funded through March 19, avoiding a shutdown. Lawmakers will still need to settle longer-term funding decisions in the new year.",
+      "discussionPrompt": "Do deadline extensions usually help people make better decisions, or do they mostly make the last-minute scramble happen later?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/29551f3dce15430cab197919bfaa04f6"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"]
     },
     {
-      "title": "Colorado River cities pursue conservation plans",
-      "summary": "Cities are expanding conservation efforts while a durable agreement for the Colorado River remains unresolved. The story highlights how places sharing one resource can plan together under long-term pressure.",
-      "discussionPrompt": "If a neighborhood had to save water together, what small change would be easiest for everyone to actually stick with?",
+      "title": "Ukraine urges partners not to normalize Russia",
+      "summary": "Ukrainian President Volodymyr Zelenskyy urged partners not to welcome Russia back internationally while attacks on Ukraine's power system continue. His remarks came amid renewed pressure for a negotiated end to the war.",
+      "discussionPrompt": "When people are trying to end a long conflict, what do you think is hardest to balance: urgency, fairness, or trust?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/a6a1fe585b9c7ee45b8471a8512c57bd"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"]
     },
     {
-      "title": "Markets close out a volatile week",
-      "summary": "Major US stock indexes finished the week with investors weighing inflation, interest-rate expectations and technology shares. Market moves can influence retirement accounts even when daily routines feel unchanged.",
-      "discussionPrompt": "Do market headlines make you curious, bored, or oddly nervous—even if you do not trade anything yourself?",
+      "title": "Canada and India announce a trade deal",
+      "summary": "Canada and India announced a trade agreement that would reduce or eliminate tariffs on more than 95% of trade, according to the Toronto Star. The deal aims to expand access to India's fast-growing market.",
+      "discussionPrompt": "What Canadian product would you be most curious to see become easier to find in another country?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
-      ]
+      "sourceNames": ["Toronto Star"],
+      "sourceUrls": ["https://d2dr22b2lm4tvw.cloudfront.net/can_ts/2026-12-13/front-page.pdf"]
     },
     {
-      "title": "India tightens rules for new messaging accounts",
-      "summary": "India says new messaging-app accounts will need to be linked to a phone SIM card from January 1, framing the policy as a fraud-prevention measure. Privacy and access questions remain part of the debate.",
-      "discussionPrompt": "Would extra identity checks make you trust a messaging app more, or would they mostly feel like another hurdle?",
+      "title": "Australia faces another round of heat warnings",
+      "summary": "Back-to-back heatwaves have prompted warnings across Australia's mainland states and territories. Forecasters say the year is on track to rank among the planet's hottest, keeping heat preparedness in focus.",
+      "discussionPrompt": "What is your best low-effort way to make a very hot day feel a little more manageable?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/environment/environment%2Btone/news"]
     },
     {
-      "title": "Airline payment data breach affects customers",
-      "summary": "Virgin Atlantic said roughly 100 customers were affected by a payment-data breach at a provider, according to a report. It is another reminder that a company can be affected through a partner.",
-      "discussionPrompt": "When a service you use has a data breach, what is the first thing you would check or change?",
+      "title": "UK and Denmark explore youth mobility plan",
+      "summary": "The UK and Denmark are exploring a youth-mobility arrangement that could make study and work exchanges easier despite post-Brexit restrictions. The idea highlights how practical travel rules can shape young people's options.",
+      "discussionPrompt": "If you could spend a year living somewhere else, would you choose it for work, school, food, scenery, or a totally different reason?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters",
-        "Financial Times"
-      ],
-      "sourceUrls": [
-        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/uk-news?page=1258%2F1000"]
     },
     {
-      "title": "Belgium's governing coalition faces a reset",
-      "summary": "Belgium's government collapsed and Prime Minister Bart De Wever resigned, Reuters reported. Coalition changes can turn into long stretches of negotiation before a new governing arrangement emerges.",
-      "discussionPrompt": "If a team cannot agree on a plan, is it better to keep negotiating or start over with a new mix of people?",
+      "title": "Fake mobile apps are a growing scam concern",
+      "summary": "Consumer advocates are warning that fake mobile apps can be costly, especially when convincing downloads mimic familiar services. The advice is simple: use official stores, check publishers, and pause before sharing details.",
+      "discussionPrompt": "What is one tiny digital safety habit you actually keep, even when you are in a hurry?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://www.streetinsider.com/Reuters/Morning%2BBid-/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/world/world%2Btone/features"]
     },
     {
-      "title": "Catalan separatist leader returns to Spain",
-      "summary": "Carles Puigdemont returned to Spain after nine years abroad following an amnesty ruling, Reuters reported. His return may reshape the conversation around Catalonia's separatist movement.",
-      "discussionPrompt": "When an old political story returns after years away, do you think people see it with fresh eyes or fall back into old arguments?",
+      "title": "World's oldest person title passes to an American",
+      "summary": "Naomi Whitehead, an American aged 116, has been recognized as the world's oldest living person after the death of Ethel Caterham. The milestone sparked interest in her long life and changing eras.",
+      "discussionPrompt": "If you could ask someone who has lived through a century one casual question, what would it be?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://d3ahdtrm1vsak0.cloudfront.net/news/world/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/us-news/all"]
     },
     {
-      "title": "A Kyiv developer turns air-defence ideas into a game",
-      "summary": "A Ukrainian developer created a computer game inspired by the complicated work of defending Kyiv's skies, Reuters reported. The project raises questions about how games can explain difficult systems.",
-      "discussionPrompt": "Can a game help people understand a complicated real-world system, or does turning it into play always leave out something important?",
+      "title": "Datacenters in space spark environmental debate",
+      "summary": "The FCC approved a proposed SpaceX network of orbital datacenters without an environmental review, according to the Guardian. Supporters see new computing capacity; critics question how space development should be governed.",
+      "discussionPrompt": "Does moving big technology projects into space sound exciting, strange, or like a problem for future roommates to sort out?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Reuters"
-      ],
-      "sourceUrls": [
-        "https://d3ahdtrm1vsak0.cloudfront.net/news/world/"
-      ]
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/us-news/us-news%2Btone/news"]
     }
   ]
 }
