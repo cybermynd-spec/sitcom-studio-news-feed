@@ -1,85 +1,85 @@
 {
-  "updatedUtc": "2026-12-13T16:38:06.741Z",
+  "updatedUtc": "2026-12-14T15:31:47.818Z",
   "topics": [
     {
-      "title": "G20 preparations put US-China ties in focus",
-      "summary": "US President Donald Trump and Chinese President Xi Jinping are expected to meet during the upcoming G20 gathering, as both governments try to steady a relationship strained by technology and trade disputes.",
-      "discussionPrompt": "If two people have a complicated history but need to work together, what makes a meeting feel productive instead of awkward?",
+      "title": "G20 opens with AI, trade and Ukraine on the agenda",
+      "summary": "Leaders are gathering in Florida for the G20, where talks are expected to cover artificial intelligence governance, trade, and the war in Ukraine. Several major leaders are absent or participating remotely.",
+      "discussionPrompt": "Big meetings love huge agendas. If you were setting the first coffee-break topic, would you pick AI, trade, or something completely lighter?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"]
+      "sourceUrls": ["https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"]
     },
     {
-      "title": "Vietnam trade deal expected at G20",
-      "summary": "The White House says a trade deal with Vietnam is expected during the G20 summit, alongside meetings with several world leaders. Trade agreements can shape prices, jobs and supply chains far from the negotiating table.",
-      "discussionPrompt": "When you hear about a trade deal, what everyday thing do you imagine it might affect first: groceries, gadgets, jobs, or something else?",
+      "title": "Hawaii's Kilauea puts on another lava display",
+      "summary": "Kilauea erupted again, sending lava from its crater in Hawaii. The volcano's recurring activity continues to draw close attention from scientists, residents and people watching the dramatic natural spectacle.",
+      "discussionPrompt": "Would you rather watch a volcano from a safe lookout or follow it through a live camera from the comfort of the couch?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"]
+      "sourceUrls": ["https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"]
     },
     {
-      "title": "US government funding deadline moves to March",
-      "summary": "President Trump signed legislation that keeps most federal agencies funded through March 19, avoiding a shutdown. Lawmakers will still need to settle longer-term funding decisions in the new year.",
-      "discussionPrompt": "Do deadline extensions usually help people make better decisions, or do they mostly make the last-minute scramble happen later?",
+      "title": "SpaceX launches a US Space Force payload",
+      "summary": "A Falcon 9 launched from California carrying a national-security payload for the US Space Force. The mission is another reminder that routine rocket launches now support communications, research and government operations.",
+      "discussionPrompt": "What everyday thing do you think would feel most surprising if you learned it quietly depended on satellites overhead?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"]
+      "sourceUrls": ["https://www.youtube.com/watch?v=5KVxgl9zTw8"]
     },
     {
-      "title": "Ukraine urges partners not to normalize Russia",
-      "summary": "Ukrainian President Volodymyr Zelenskyy urged partners not to welcome Russia back internationally while attacks on Ukraine's power system continue. His remarks came amid renewed pressure for a negotiated end to the war.",
-      "discussionPrompt": "When people are trying to end a long conflict, what do you think is hardest to balance: urgency, fairness, or trust?",
+      "title": "China earthquake rescue work continues in Gansu",
+      "summary": "Rescuers in northwestern China are searching damaged buildings after an earthquake in Gansu province. Cold conditions and disrupted infrastructure are complicating the response, with local officials focused on locating survivors and assisting displaced residents.",
+      "discussionPrompt": "When a community has to pull together quickly after a disaster, what kind of practical help do you think matters first?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"]
+      "sourceNames": ["BBC News"],
+      "sourceUrls": ["https://www.bbc.co.uk/news/articles/c6p9d30727jro"]
     },
     {
-      "title": "Canada and India announce a trade deal",
-      "summary": "Canada and India announced a trade agreement that would reduce or eliminate tariffs on more than 95% of trade, according to the Toronto Star. The deal aims to expand access to India's fast-growing market.",
-      "discussionPrompt": "What Canadian product would you be most curious to see become easier to find in another country?",
+      "title": "Britain raises concern about cyber pressure from Russia",
+      "summary": "UK officials say intelligence points to an increased risk of Russian hybrid activity in Europe, including cyber pressure. The comments put digital infrastructure and resilience back into the conversation around international security.",
+      "discussionPrompt": "What is one boring-looking piece of everyday infrastructure you would suddenly miss most if it went offline for a day?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Toronto Star"],
-      "sourceUrls": ["https://d2dr22b2lm4tvw.cloudfront.net/can_ts/2026-12-13/front-page.pdf"]
+      "sourceNames": ["BBC News"],
+      "sourceUrls": ["https://www.bbc.com/news"]
     },
     {
-      "title": "Australia faces another round of heat warnings",
-      "summary": "Back-to-back heatwaves have prompted warnings across Australia's mainland states and territories. Forecasters say the year is on track to rank among the planet's hottest, keeping heat preparedness in focus.",
-      "discussionPrompt": "What is your best low-effort way to make a very hot day feel a little more manageable?",
+      "title": "BP agrees to sell its North Sea business",
+      "summary": "BP has agreed a deal to exit its North Sea business after six decades, according to BBC reporting. The move adds to discussion about energy investment, jobs and the changing role of older oil and gas assets.",
+      "discussionPrompt": "When a company leaves a place it has been for decades, what change do you think local people notice first?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment/environment%2Btone/news"]
+      "sourceNames": ["BBC News"],
+      "sourceUrls": ["https://www.bbc.com/news"]
     },
     {
-      "title": "UK and Denmark explore youth mobility plan",
-      "summary": "The UK and Denmark are exploring a youth-mobility arrangement that could make study and work exchanges easier despite post-Brexit restrictions. The idea highlights how practical travel rules can shape young people's options.",
-      "discussionPrompt": "If you could spend a year living somewhere else, would you choose it for work, school, food, scenery, or a totally different reason?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/uk-news?page=1258%2F1000"]
-    },
-    {
-      "title": "Fake mobile apps are a growing scam concern",
-      "summary": "Consumer advocates are warning that fake mobile apps can be costly, especially when convincing downloads mimic familiar services. The advice is simple: use official stores, check publishers, and pause before sharing details.",
-      "discussionPrompt": "What is one tiny digital safety habit you actually keep, even when you are in a hurry?",
+      "title": "Harry Kane receives BBC sports honor",
+      "summary": "England football captain Harry Kane was named BBC Sports Personality of the Year for 2026. The award recognizes a standout sporting year and has sparked the familiar debate about how individual honors measure team sports.",
+      "discussionPrompt": "For a team sport, should a big individual award go to the best player, the best leader, or the person with the best story?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/world%2Btone/features"]
+      "sourceUrls": ["https://www.theguardian.com/sport"]
     },
     {
-      "title": "World's oldest person title passes to an American",
-      "summary": "Naomi Whitehead, an American aged 116, has been recognized as the world's oldest living person after the death of Ethel Caterham. The milestone sparked interest in her long life and changing eras.",
-      "discussionPrompt": "If you could ask someone who has lived through a century one casual question, what would it be?",
+      "title": "Rare cyclone reaches the Maldives region",
+      "summary": "A cyclone unusually close to the equator is the first reported to hit the Maldives since 1878, according to The Guardian. The event is drawing attention because of its unusual track and potential effects on island communities.",
+      "discussionPrompt": "If you lived on a small island, which weather app feature would you check obsessively before planning the week?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/us-news/all"]
+      "sourceUrls": ["https://www.theguardian.com/environment"]
     },
     {
-      "title": "Datacenters in space spark environmental debate",
-      "summary": "The FCC approved a proposed SpaceX network of orbital datacenters without an environmental review, according to the Guardian. Supporters see new computing capacity; critics question how space development should be governed.",
-      "discussionPrompt": "Does moving big technology projects into space sound exciting, strange, or like a problem for future roommates to sort out?",
+      "title": "Young campaigners fight to save a Rome cinema",
+      "summary": "Young people in Rome are campaigning to protect a historic cinema from redevelopment. The local effort has turned into a wider conversation about preserving cultural spaces while cities make room for new housing and businesses.",
+      "discussionPrompt": "What neighborhood place would you most want saved: an old cinema, a diner, a library, a park, or something else?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/us-news/us-news%2Btone/news"]
+      "sourceUrls": ["https://www.theguardian.com/world/italy"]
+    },
+    {
+      "title": "Warm weather reshapes Britain's pre-holiday forecast",
+      "summary": "Britain is expecting an unseasonably warm spell in the run-up to Christmas, The Guardian reports. The forecast is prompting a small but familiar seasonal question: when does weather stop feeling festive and start feeling just plain odd?",
+      "discussionPrompt": "Does warm weather near the holidays feel like a welcome bonus, or does it make the season feel slightly out of sync?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["The Guardian"],
+      "sourceUrls": ["https://www.theguardian.com/uk-news"]
     }
   ]
 }
