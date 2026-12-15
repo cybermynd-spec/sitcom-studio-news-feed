@@ -1,85 +1,125 @@
 {
-  "updatedUtc": "2026-12-14T15:31:47.818Z",
+  "updatedUtc": "2026-12-15T16:35:09.800Z",
   "topics": [
     {
-      "title": "G20 opens with AI, trade and Ukraine on the agenda",
-      "summary": "Leaders are gathering in Florida for the G20, where talks are expected to cover artificial intelligence governance, trade, and the war in Ukraine. Several major leaders are absent or participating remotely.",
-      "discussionPrompt": "Big meetings love huge agendas. If you were setting the first coffee-break topic, would you pick AI, trade, or something completely lighter?",
+      "title": "G20 turns to energy and artificial intelligence",
+      "summary": "G20 leaders are holding a second day of talks in Florida focused on energy production and artificial intelligence. The agenda highlights the challenge of finding common ground on technology, trade and wider global priorities.",
+      "discussionPrompt": "If you had five minutes with the G20 planners, would you push for an energy idea, an AI rule, or a truly great group lunch?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"
+      ]
     },
     {
-      "title": "Hawaii's Kilauea puts on another lava display",
-      "summary": "Kilauea erupted again, sending lava from its crater in Hawaii. The volcano's recurring activity continues to draw close attention from scientists, residents and people watching the dramatic natural spectacle.",
-      "discussionPrompt": "Would you rather watch a volcano from a safe lookout or follow it through a live camera from the comfort of the couch?",
+      "title": "OpenAI calls for a dedicated U.S. AI regulator",
+      "summary": "OpenAI leaders are urging creation of a federal agency focused on artificial intelligence. The proposal adds another voice to the ongoing debate over how innovation, safety and public oversight should fit together.",
+      "discussionPrompt": "Would a new agency make AI feel more trustworthy to you, or would you rather see existing agencies learn the job?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a"
+      ]
     },
     {
-      "title": "SpaceX launches a US Space Force payload",
-      "summary": "A Falcon 9 launched from California carrying a national-security payload for the US Space Force. The mission is another reminder that routine rocket launches now support communications, research and government operations.",
-      "discussionPrompt": "What everyday thing do you think would feel most surprising if you learned it quietly depended on satellites overhead?",
+      "title": "India and the U.S. announce an interim trade deal",
+      "summary": "India and the United States announced an interim trade agreement aimed at easing tensions around tariffs. Officials said it could expand access to markets while supporting energy, technology and manufacturing ties.",
+      "discussionPrompt": "When countries make a trade deal, what everyday item do you secretly hope gets cheaper or easier to find?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://www.youtube.com/watch?v=5KVxgl9zTw8"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081"
+      ]
     },
     {
-      "title": "China earthquake rescue work continues in Gansu",
-      "summary": "Rescuers in northwestern China are searching damaged buildings after an earthquake in Gansu province. Cold conditions and disrupted infrastructure are complicating the response, with local officials focused on locating survivors and assisting displaced residents.",
-      "discussionPrompt": "When a community has to pull together quickly after a disaster, what kind of practical help do you think matters first?",
+      "title": "Markets stay jumpy around big technology stocks",
+      "summary": "Wall Street trading was uneven as major technology shares remained unsettled. Investors are weighing expectations around artificial-intelligence profits alongside inflation and interest-rate signals.",
+      "discussionPrompt": "Do you follow market news because it affects real life, or does the daily up-and-down feel like weather for people in suits?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["BBC News"],
-      "sourceUrls": ["https://www.bbc.co.uk/news/articles/c6p9d30727jro"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381"
+      ]
     },
     {
-      "title": "Britain raises concern about cyber pressure from Russia",
-      "summary": "UK officials say intelligence points to an increased risk of Russian hybrid activity in Europe, including cyber pressure. The comments put digital infrastructure and resilience back into the conversation around international security.",
-      "discussionPrompt": "What is one boring-looking piece of everyday infrastructure you would suddenly miss most if it went offline for a day?",
+      "title": "Nuclear education partnership aims at young learners",
+      "summary": "Melania Trump and the International Atomic Energy Agency announced a three-year education partnership on peaceful uses of nuclear technology. The program is intended to introduce students to science and future technology opportunities.",
+      "discussionPrompt": "What science topic do you wish school had made feel more like an adventure: space, energy, oceans, or something else?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["BBC News"],
-      "sourceUrls": ["https://www.bbc.com/news"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/c63c3a3b6787f179ad1a375e8610fd97"
+      ]
     },
     {
-      "title": "BP agrees to sell its North Sea business",
-      "summary": "BP has agreed a deal to exit its North Sea business after six decades, according to BBC reporting. The move adds to discussion about energy investment, jobs and the changing role of older oil and gas assets.",
-      "discussionPrompt": "When a company leaves a place it has been for decades, what change do you think local people notice first?",
+      "title": "Vietnam and the U.S. reach a trade agreement",
+      "summary": "The United States and Vietnam announced a trade agreement at the G20. It includes Vietnam lowering tariffs on most U.S. exports and plans involving aircraft and agricultural purchases.",
+      "discussionPrompt": "If a trade agreement came with a cultural-exchange bonus, what food, show, game, or holiday would you want introduced to your neighborhood?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["BBC News"],
-      "sourceUrls": ["https://www.bbc.com/news"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://wfmj.com/story/370536472/ap-news-summary-at-1233-am-est"
+      ]
     },
     {
-      "title": "Harry Kane receives BBC sports honor",
-      "summary": "England football captain Harry Kane was named BBC Sports Personality of the Year for 2026. The award recognizes a standout sporting year and has sparked the familiar debate about how individual honors measure team sports.",
-      "discussionPrompt": "For a team sport, should a big individual award go to the best player, the best leader, or the person with the best story?",
+      "title": "Canada-India trade details draw close attention",
+      "summary": "Canadian experts are examining a new Canada-India trade deal, with key details on tariffs and quotas still emerging. The initial view is cautiously positive, while the practical effects will depend on the final terms.",
+      "discussionPrompt": "When a deal sounds promising but the fine print is still coming, are you optimistic, skeptical, or just waiting for someone to translate it?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/sport"]
+      "sourceNames": [
+        "CBC News"
+      ],
+      "sourceUrls": [
+        "https://www.cbc.ca/news/politics/canada-india-trade-deal-details-9.7461395"
+      ]
     },
     {
-      "title": "Rare cyclone reaches the Maldives region",
-      "summary": "A cyclone unusually close to the equator is the first reported to hit the Maldives since 1878, according to The Guardian. The event is drawing attention because of its unusual track and potential effects on island communities.",
-      "discussionPrompt": "If you lived on a small island, which weather app feature would you check obsessively before planning the week?",
+      "title": "A large Russia-Ukraine prisoner exchange is being prepared",
+      "summary": "Ukrainian prisoners were flown to Belarus as Moscow and Kyiv prepared for what could become the war's largest prisoner exchange. The planned exchange has drawn attention as a rare practical humanitarian step.",
+      "discussionPrompt": "Even during a long conflict, small openings can matter. What kinds of practical gestures help people believe progress is still possible?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/environment"]
+      "sourceNames": [
+        "CBC News"
+      ],
+      "sourceUrls": [
+        "https://www.cbc.ca/news/world/russia-ukraine-prisoner-exchange-9.7461961"
+      ]
     },
     {
-      "title": "Young campaigners fight to save a Rome cinema",
-      "summary": "Young people in Rome are campaigning to protect a historic cinema from redevelopment. The local effort has turned into a wider conversation about preserving cultural spaces while cities make room for new housing and businesses.",
-      "discussionPrompt": "What neighborhood place would you most want saved: an old cinema, a diner, a library, a park, or something else?",
+      "title": "AI and cyber resilience stay high on the G20 agenda",
+      "summary": "Leaders and technology executives meeting around the G20 have been urged to make AI part of the answer to cyberattacks. The conversations focus on keeping people in control while technology develops quickly.",
+      "discussionPrompt": "What would make you feel safer online without making everyday apps annoyingly complicated: better defaults, clearer warnings, or something else?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/world/italy"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+      ]
     },
     {
-      "title": "Warm weather reshapes Britain's pre-holiday forecast",
-      "summary": "Britain is expecting an unseasonably warm spell in the run-up to Christmas, The Guardian reports. The forecast is prompting a small but familiar seasonal question: when does weather stop feeling festive and start feeling just plain odd?",
-      "discussionPrompt": "Does warm weather near the holidays feel like a welcome bonus, or does it make the season feel slightly out of sync?",
+      "title": "North Korea signals a year-end nuclear policy discussion",
+      "summary": "North Korean officials say a party meeting later this month will consider steps to strengthen the country's nuclear posture. South Korea said the statement appears aimed at reinforcing Pyongyang's message to outside governments.",
+      "discussionPrompt": "When governments use big, stern language, what helps ordinary people separate the headline drama from what may actually change?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["The Guardian"],
-      "sourceUrls": ["https://www.theguardian.com/uk-news"]
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/ee4e1f570dafdd946c17921ca610a438"
+      ]
     }
   ]
 }
