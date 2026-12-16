@@ -1,125 +1,85 @@
 {
-  "updatedUtc": "2026-12-15T16:35:09.800Z",
+  "updatedUtc": "2026-12-16T15:00:00Z",
   "topics": [
     {
-      "title": "G20 turns to energy and artificial intelligence",
-      "summary": "G20 leaders are holding a second day of talks in Florida focused on energy production and artificial intelligence. The agenda highlights the challenge of finding common ground on technology, trade and wider global priorities.",
-      "discussionPrompt": "If you had five minutes with the G20 planners, would you push for an energy idea, an AI rule, or a truly great group lunch?",
+      "title": "G20 wraps with artificial intelligence still in focus",
+      "summary": "Leaders at the G20 meeting in Florida discussed artificial intelligence alongside trade and global coordination. The talks showed broad interest in AI's economic potential, while differences over rules and oversight remain.",
+      "discussionPrompt": "If you were planning a big international meeting, would you rather tackle AI rules, trade rules, or the impossible task of choosing one shared dessert?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"]
     },
     {
-      "title": "OpenAI calls for a dedicated U.S. AI regulator",
-      "summary": "OpenAI leaders are urging creation of a federal agency focused on artificial intelligence. The proposal adds another voice to the ongoing debate over how innovation, safety and public oversight should fit together.",
-      "discussionPrompt": "Would a new agency make AI feel more trustworthy to you, or would you rather see existing agencies learn the job?",
+      "title": "Four states seek stronger safeguards from AI companies",
+      "summary": "Four U.S. states have sued major American and Chinese AI companies, seeking safety measures before high-risk systems are released. The cases add to the debate over who should set and enforce AI safeguards.",
+      "discussionPrompt": "When a powerful new technology arrives, do you want rules written early, tested in public, or adjusted as people learn what actually goes wrong?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/c04a27399f3094ae1889776549b9e252"]
     },
     {
-      "title": "India and the U.S. announce an interim trade deal",
-      "summary": "India and the United States announced an interim trade agreement aimed at easing tensions around tariffs. Officials said it could expand access to markets while supporting energy, technology and manufacturing ties.",
-      "discussionPrompt": "When countries make a trade deal, what everyday item do you secretly hope gets cheaper or easier to find?",
+      "title": "AI chip shares help lift an uneven Wall Street",
+      "summary": "Nvidia and other AI-related chip stocks helped lift Wall Street even as much of the market fell. Investors are still weighing big expectations for artificial intelligence against a mixed economic backdrop.",
+      "discussionPrompt": "Do you find stock-market headlines useful, or do they feel like a scoreboard for a game where nobody explained the rules?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"]
     },
     {
-      "title": "Markets stay jumpy around big technology stocks",
-      "summary": "Wall Street trading was uneven as major technology shares remained unsettled. Investors are weighing expectations around artificial-intelligence profits alongside inflation and interest-rate signals.",
-      "discussionPrompt": "Do you follow market news because it affects real life, or does the daily up-and-down feel like weather for people in suits?",
+      "title": "Canada releases a cyber-resilience action plan",
+      "summary": "Canada released an action plan focused on stronger cyber defences, protecting critical infrastructure, and practical preparedness. It encourages everyday steps such as updates, multifactor authentication, and planning for temporary digital disruptions.",
+      "discussionPrompt": "What is the one online-safety habit you actually stick with: password manager, updates, two-step sign-in, or asking a tech-savvy friend for help?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381"
-      ]
+      "sourceNames": ["Government of Canada"],
+      "sourceUrls": ["https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html"]
     },
     {
-      "title": "Nuclear education partnership aims at young learners",
-      "summary": "Melania Trump and the International Atomic Energy Agency announced a three-year education partnership on peaceful uses of nuclear technology. The program is intended to introduce students to science and future technology opportunities.",
-      "discussionPrompt": "What science topic do you wish school had made feel more like an adventure: space, energy, oceans, or something else?",
+      "title": "Europe backs preparation for crewed spacecraft",
+      "summary": "European Space Agency members approved shifting funding toward independent space-exploration capabilities, including early work on a European spacecraft for astronauts. The move aims to reduce reliance on foreign partners for human spaceflight.",
+      "discussionPrompt": "If Europe gets its own crewed spacecraft, what should its first mission carry besides astronauts: art, music, a tiny library, or the world's best snacks?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/c63c3a3b6787f179ad1a375e8610fd97"
-      ]
+      "sourceNames": ["Reuters"],
+      "sourceUrls": ["https://www.marketscreener.com/news/europe-backs-plan-to-boost-autonomy-develop-crewed-spacecraft-ce7850dfda8af525"]
     },
     {
-      "title": "Vietnam and the U.S. reach a trade agreement",
-      "summary": "The United States and Vietnam announced a trade agreement at the G20. It includes Vietnam lowering tariffs on most U.S. exports and plans involving aircraft and agricultural purchases.",
-      "discussionPrompt": "If a trade agreement came with a cultural-exchange bonus, what food, show, game, or holiday would you want introduced to your neighborhood?",
+      "title": "China plans stronger extreme-weather alerts",
+      "summary": "China's weather service says it will strengthen warnings for heatwaves, typhoons, and freezing conditions in 2027. The plan reflects growing attention to preparing communities for more frequent and severe extreme weather.",
+      "discussionPrompt": "What weather warning do you take most seriously: heat, snow, wind, rain, or the mysterious forecast icon that looks like it means 'good luck'?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://wfmj.com/story/370536472/ap-news-summary-at-1233-am-est"
-      ]
+      "sourceNames": ["Reuters"],
+      "sourceUrls": ["https://www.reuters.com/business/environment/china-strengthen-warnings-extreme-weather-2027-2026-12-16/"]
     },
     {
-      "title": "Canada-India trade details draw close attention",
-      "summary": "Canadian experts are examining a new Canada-India trade deal, with key details on tariffs and quotas still emerging. The initial view is cautiously positive, while the practical effects will depend on the final terms.",
-      "discussionPrompt": "When a deal sounds promising but the fine print is still coming, are you optimistic, skeptical, or just waiting for someone to translate it?",
+      "title": "Bolivia's Andean 'Sistine Chapel' reopens",
+      "summary": "A restored 1608 church in Curahuara de Carangas, Bolivia, known as the 'Sistine Chapel of the Andes,' has reopened. The renewal brings fresh attention to a remarkable historic site and its painted interiors.",
+      "discussionPrompt": "Would you rather spend a day exploring an old painted church, a castle, or an archaeological site where nobody is entirely sure what each room was for?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "CBC News"
-      ],
-      "sourceUrls": [
-        "https://www.cbc.ca/news/politics/canada-india-trade-deal-details-9.7461395"
-      ]
+      "sourceNames": ["Reuters"],
+      "sourceUrls": ["https://www.reutersconnect.com/item/restored-1608-church-known-as-sistine-chapel-of-the-andes-reopens-in-bolivia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY4UEFGN05ZSw"]
     },
     {
-      "title": "A large Russia-Ukraine prisoner exchange is being prepared",
-      "summary": "Ukrainian prisoners were flown to Belarus as Moscow and Kyiv prepared for what could become the war's largest prisoner exchange. The planned exchange has drawn attention as a rare practical humanitarian step.",
-      "discussionPrompt": "Even during a long conflict, small openings can matter. What kinds of practical gestures help people believe progress is still possible?",
+      "title": "European Union eases some state-aid rules",
+      "summary": "The European Commission adopted simplified state-aid rules intended to give member states more flexibility supporting innovation, the energy transition, and less-developed regions.",
+      "discussionPrompt": "If your town got a big innovation grant, would you spend it on cleaner energy, better transit, a public workshop, or something delightfully unexpected?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "CBC News"
-      ],
-      "sourceUrls": [
-        "https://www.cbc.ca/news/world/russia-ukraine-prisoner-exchange-9.7461961"
-      ]
+      "sourceNames": ["Reuters"],
+      "sourceUrls": ["https://www.reuters.com/world/eu-adopts-simplified-state-aid-rules-2026-12-16/"]
     },
     {
-      "title": "AI and cyber resilience stay high on the G20 agenda",
-      "summary": "Leaders and technology executives meeting around the G20 have been urged to make AI part of the answer to cyberattacks. The conversations focus on keeping people in control while technology develops quickly.",
-      "discussionPrompt": "What would make you feel safer online without making everyday apps annoyingly complicated: better defaults, clearer warnings, or something else?",
+      "title": "Campuses weigh AI's social side",
+      "summary": "Students and educators are examining how AI is changing college life beyond coursework, including questions about connection, creativity, and wellbeing. The story highlights a growing conversation about using new tools without losing community.",
+      "discussionPrompt": "Does a helpful digital assistant make people more connected, more isolated, or mostly just better at putting off chores in new ways?",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://apnews.com/article/e0bc8b4f3849b02294d5303cf2d61b85"]
     },
     {
-      "title": "North Korea signals a year-end nuclear policy discussion",
-      "summary": "North Korean officials say a party meeting later this month will consider steps to strengthen the country's nuclear posture. South Korea said the statement appears aimed at reinforcing Pyongyang's message to outside governments.",
-      "discussionPrompt": "When governments use big, stern language, what helps ordinary people separate the headline drama from what may actually change?",
+      "title": "College sports eligibility ruling disrupts playoff week",
+      "summary": "A Kentucky court ruling affected the eligibility of several college athletes, including players preparing for major postseason games. Schools are challenging the decision as the wider debate over college-sports rules continues.",
+      "discussionPrompt": "Should college sports rules aim most for fairness, simplicity, player freedom, or protecting the traditions fans love? You only get to pick two.",
       "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/ee4e1f570dafdd946c17921ca610a438"
-      ]
+      "sourceNames": ["Associated Press"],
+      "sourceUrls": ["https://wfmj.producer.immergo.tv/story/370536820/ap-sports-summarybrief-at-809-am-est"]
     }
   ]
 }
