@@ -1,82 +1,82 @@
 {
-  "updatedUtc": "2026-12-16T15:00:00Z",
+  "updatedUtc": "2026-12-17T15:10:00Z",
   "topics": [
     {
-      "title": "G20 wraps with artificial intelligence still in focus",
-      "summary": "Leaders at the G20 meeting in Florida discussed artificial intelligence alongside trade and global coordination. The talks showed broad interest in AI's economic potential, while differences over rules and oversight remain.",
-      "discussionPrompt": "If you were planning a big international meeting, would you rather tackle AI rules, trade rules, or the impossible task of choosing one shared dessert?",
+      "title": "US and India announce an interim trade agreement",
+      "summary": "The United States and India announced an interim trade agreement after talks around the G20 meeting in Florida. Officials presented it as a reset after tariff tensions, with work still ahead on the agreement's details.",
+      "discussionPrompt": "Trade deals sound enormous, but they often begin with everyday stuff. What product would you most want to become cheaper or easier to find?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["Associated Press", "Reuters"],
+      "sourceUrls": ["https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081", "https://www.reuters.com/world/us/india-us-trade-deal-2026-12-14/"]
+    },
+    {
+      "title": "Mexico looks to keep US trade talks moving",
+      "summary": "Mexico says it will keep pursuing a trade agreement with the United States while also building economic ties with Brazil and Canada. The comments followed a G20 meeting that did not produce the anticipated US-Mexico deal.",
+      "discussionPrompt": "If you ran a neighborhood market, would you rather rely on one giant supplier or several smaller ones? What would make you choose?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"]
+      "sourceUrls": ["https://apnews.com/article/068a3213cbbf67e131cac4195c55a33e"]
     },
     {
-      "title": "Four states seek stronger safeguards from AI companies",
-      "summary": "Four U.S. states have sued major American and Chinese AI companies, seeking safety measures before high-risk systems are released. The cases add to the debate over who should set and enforce AI safeguards.",
-      "discussionPrompt": "When a powerful new technology arrives, do you want rules written early, tested in public, or adjusted as people learn what actually goes wrong?",
+      "title": "AI regulation stays a global conversation",
+      "summary": "Artificial intelligence remained a major topic around the G20, as governments and companies weigh innovation against safety and accountability. Different countries still favor different approaches to setting practical guardrails.",
+      "discussionPrompt": "If your town made a few rules for AI assistants, what would be the first rule: transparency, privacy, safety testing, or a very clear off switch?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/c04a27399f3094ae1889776549b9e252"]
+      "sourceNames": ["BBC World Service"],
+      "sourceUrls": ["https://wspartners.bbc.com/schedules/bbc_world_service_uk/week/2026-12-14"]
     },
     {
-      "title": "AI chip shares help lift an uneven Wall Street",
-      "summary": "Nvidia and other AI-related chip stocks helped lift Wall Street even as much of the market fell. Investors are still weighing big expectations for artificial intelligence against a mixed economic backdrop.",
-      "discussionPrompt": "Do you find stock-market headlines useful, or do they feel like a scoreboard for a game where nobody explained the rules?",
+      "title": "Germany's wind-power growth draws attention",
+      "summary": "Germany added substantially more onshore wind capacity in the first nine months of 2026 than in the same period last year, according to industry data. The growth is part of a wider discussion about dependable, lower-carbon energy.",
+      "discussionPrompt": "Would you rather live near a wind farm, solar field, hydro dam, or none of them if it meant paying a little more for power?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"]
+      "sourceNames": ["Associated Press", "Global Wind Energy Council"],
+      "sourceUrls": ["https://apnews.com/article/aa0693d38f0e05d25677f99c7855631d", "https://gwec.net/"]
     },
     {
-      "title": "Canada releases a cyber-resilience action plan",
-      "summary": "Canada released an action plan focused on stronger cyber defences, protecting critical infrastructure, and practical preparedness. It encourages everyday steps such as updates, multifactor authentication, and planning for temporary digital disruptions.",
-      "discussionPrompt": "What is the one online-safety habit you actually stick with: password manager, updates, two-step sign-in, or asking a tech-savvy friend for help?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": ["Government of Canada"],
-      "sourceUrls": ["https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html"]
-    },
-    {
-      "title": "Europe backs preparation for crewed spacecraft",
-      "summary": "European Space Agency members approved shifting funding toward independent space-exploration capabilities, including early work on a European spacecraft for astronauts. The move aims to reduce reliance on foreign partners for human spaceflight.",
-      "discussionPrompt": "If Europe gets its own crewed spacecraft, what should its first mission carry besides astronauts: art, music, a tiny library, or the world's best snacks?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": ["Reuters"],
-      "sourceUrls": ["https://www.marketscreener.com/news/europe-backs-plan-to-boost-autonomy-develop-crewed-spacecraft-ce7850dfda8af525"]
-    },
-    {
-      "title": "China plans stronger extreme-weather alerts",
-      "summary": "China's weather service says it will strengthen warnings for heatwaves, typhoons, and freezing conditions in 2027. The plan reflects growing attention to preparing communities for more frequent and severe extreme weather.",
-      "discussionPrompt": "What weather warning do you take most seriously: heat, snow, wind, rain, or the mysterious forecast icon that looks like it means 'good luck'?",
+      "title": "China plans stronger weather warnings",
+      "summary": "China's weather service says it plans to strengthen alerts for heatwaves, typhoons, and freezing conditions in 2027. The effort reflects increasing attention to helping communities prepare for disruptive weather.",
+      "discussionPrompt": "What weather alert changes your plans fastest: high wind, heavy snow, extreme heat, flooding, or a forecast that says 'maybe everything'?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Reuters"],
       "sourceUrls": ["https://www.reuters.com/business/environment/china-strengthen-warnings-extreme-weather-2027-2026-12-16/"]
     },
     {
-      "title": "Bolivia's Andean 'Sistine Chapel' reopens",
-      "summary": "A restored 1608 church in Curahuara de Carangas, Bolivia, known as the 'Sistine Chapel of the Andes,' has reopened. The renewal brings fresh attention to a remarkable historic site and its painted interiors.",
-      "discussionPrompt": "Would you rather spend a day exploring an old painted church, a castle, or an archaeological site where nobody is entirely sure what each room was for?",
+      "title": "European space plans look toward crewed missions",
+      "summary": "European Space Agency members have backed early work toward more independent human-spaceflight capability, including a European spacecraft concept. The proposal aims to give Europe more choices in future exploration partnerships.",
+      "discussionPrompt": "If a new crewed spacecraft needed one symbolic item on board, would you choose a tiny library, a music playlist, local art, or an absurdly good snack?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": ["Reuters"],
+      "sourceUrls": ["https://www.marketscreener.com/news/europe-backs-plan-to-boost-autonomy-develop-crewed-spacecraft-ce7850dfda8af525"]
+    },
+    {
+      "title": "A restored Bolivian church reopens",
+      "summary": "A 1608 church in Curahuara de Carangas, Bolivia, often called the 'Sistine Chapel of the Andes,' has reopened after restoration. The project brings renewed attention to its remarkable painted interiors and local heritage.",
+      "discussionPrompt": "For a day out, would you pick an old painted church, a castle, a museum, or an archaeological site where every room has competing theories?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Reuters"],
       "sourceUrls": ["https://www.reutersconnect.com/item/restored-1608-church-known-as-sistine-chapel-of-the-andes-reopens-in-bolivia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY4UEFGN05ZSw"]
     },
     {
-      "title": "European Union eases some state-aid rules",
-      "summary": "The European Commission adopted simplified state-aid rules intended to give member states more flexibility supporting innovation, the energy transition, and less-developed regions.",
-      "discussionPrompt": "If your town got a big innovation grant, would you spend it on cleaner energy, better transit, a public workshop, or something delightfully unexpected?",
+      "title": "Canada focuses on cyber resilience",
+      "summary": "Canada continues to emphasize cyber resilience as governments, businesses, and households face growing digital-security challenges. The practical theme is familiar: updates, strong passwords, and two-step sign-in can prevent many routine problems.",
+      "discussionPrompt": "Which online-safety habit actually works for you: a password manager, updates right away, two-step sign-in, or recruiting a tech-savvy friend?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Reuters"],
-      "sourceUrls": ["https://www.reuters.com/world/eu-adopts-simplified-state-aid-rules-2026-12-16/"]
+      "sourceNames": ["CBC News"],
+      "sourceUrls": ["https://www.youtube.com/watch?v=Hqwaz1LboQw"]
     },
     {
-      "title": "Campuses weigh AI's social side",
-      "summary": "Students and educators are examining how AI is changing college life beyond coursework, including questions about connection, creativity, and wellbeing. The story highlights a growing conversation about using new tools without losing community.",
-      "discussionPrompt": "Does a helpful digital assistant make people more connected, more isolated, or mostly just better at putting off chores in new ways?",
+      "title": "AI chip stocks help lift an uneven market",
+      "summary": "AI-related chip shares helped lift parts of Wall Street while many other stocks were weaker. Investors are still weighing high expectations for artificial intelligence against a mixed economic outlook.",
+      "discussionPrompt": "Do stock-market headlines feel useful to you, or like a scoreboard for a game where nobody gave out the rulebook?",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/e0bc8b4f3849b02294d5303cf2d61b85"]
+      "sourceUrls": ["https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"]
     },
     {
-      "title": "College sports eligibility ruling disrupts playoff week",
-      "summary": "A Kentucky court ruling affected the eligibility of several college athletes, including players preparing for major postseason games. Schools are challenging the decision as the wider debate over college-sports rules continues.",
-      "discussionPrompt": "Should college sports rules aim most for fairness, simplicity, player freedom, or protecting the traditions fans love? You only get to pick two.",
+      "title": "College sports rules face another eligibility debate",
+      "summary": "A Kentucky court ruling has affected the eligibility of several college athletes near postseason play. Schools are challenging the decision as the larger conversation about player rights and college-sports rules continues.",
+      "discussionPrompt": "Should college sports rules prioritize fairness, simplicity, player freedom, or tradition? Pick two—because apparently every rulebook needs a tough choice.",
       "tone": "curious, casual, balanced",
       "sourceNames": ["Associated Press"],
       "sourceUrls": ["https://wfmj.producer.immergo.tv/story/370536820/ap-sports-summarybrief-at-809-am-est"]
