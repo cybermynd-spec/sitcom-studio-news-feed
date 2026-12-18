@@ -1,85 +1,125 @@
 {
-  "updatedUtc": "2026-12-17T15:10:00Z",
+  "updatedUtc": "2026-12-18T16:38:22.879Z",
   "topics": [
     {
-      "title": "US and India announce an interim trade agreement",
-      "summary": "The United States and India announced an interim trade agreement after talks around the G20 meeting in Florida. Officials presented it as a reset after tariff tensions, with work still ahead on the agreement's details.",
-      "discussionPrompt": "Trade deals sound enormous, but they often begin with everyday stuff. What product would you most want to become cheaper or easier to find?",
+      "title": "A time capsule for 2126",
+      "summary": "Sydney’s Powerhouse Parramatta buried a time capsule containing 100 objects, including native seeds, beach sand and a 3D-printed Minecraft sword. It is set to be opened in a century.",
+      "discussionPrompt": "What ordinary object from your life would make a great surprise for someone in 2126?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press", "Reuters"],
-      "sourceUrls": ["https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081", "https://www.reuters.com/world/us/india-us-trade-deal-2026-12-14/"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/culture/gallery/2026/dec/19/sydney-powerhouse-time-capsule-100-objects-to-be-opened-in-2126"
+      ]
     },
     {
-      "title": "Mexico looks to keep US trade talks moving",
-      "summary": "Mexico says it will keep pursuing a trade agreement with the United States while also building economic ties with Brazil and Canada. The comments followed a G20 meeting that did not produce the anticipated US-Mexico deal.",
-      "discussionPrompt": "If you ran a neighborhood market, would you rather rely on one giant supplier or several smaller ones? What would make you choose?",
+      "title": "A Scottish rewilding gift",
+      "summary": "A £40 million land gift will help the Scottish Wildlife Trust restore woodland, peatland and salmon rivers across four Highland estates.",
+      "discussionPrompt": "If you could restore one patch of nature near home, what would you hope to see return?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/068a3213cbbf67e131cac4195c55a33e"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
     },
     {
-      "title": "AI regulation stays a global conversation",
-      "summary": "Artificial intelligence remained a major topic around the G20, as governments and companies weigh innovation against safety and accountability. Different countries still favor different approaches to setting practical guardrails.",
-      "discussionPrompt": "If your town made a few rules for AI assistants, what would be the first rule: transparency, privacy, safety testing, or a very clear off switch?",
+      "title": "Schools get more choice over AI search",
+      "summary": "Google changed course after concerns from educators and a settlement with the US Federal Trade Commission, giving schools a choice about using search with integrated AI tools.",
+      "discussionPrompt": "If you were setting up a classroom, where would an AI helper be useful, and where would you leave it out?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["BBC World Service"],
-      "sourceUrls": ["https://wspartners.bbc.com/schedules/bbc_world_service_uk/week/2026-12-14"]
+      "sourceNames": [
+        "The Christian Science Monitor"
+      ],
+      "sourceUrls": [
+        "https://www.csmonitor.com/Daily/2026/20261218"
+      ]
     },
     {
-      "title": "Germany's wind-power growth draws attention",
-      "summary": "Germany added substantially more onshore wind capacity in the first nine months of 2026 than in the same period last year, according to industry data. The growth is part of a wider discussion about dependable, lower-carbon energy.",
-      "discussionPrompt": "Would you rather live near a wind farm, solar field, hydro dam, or none of them if it meant paying a little more for power?",
+      "title": "Netflix lands future World Cup rights",
+      "summary": "Netflix has secured rights to the 2030 and 2034 FIFA World Cups, with the BBC reporting plans to work with local groups on free public viewings.",
+      "discussionPrompt": "Would you rather watch a big match at home, in a packed café, or at a community screening?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press", "Global Wind Energy Council"],
-      "sourceUrls": ["https://apnews.com/article/aa0693d38f0e05d25677f99c7855631d", "https://gwec.net/"]
+      "sourceNames": [
+        "BBC World Service"
+      ],
+      "sourceUrls": [
+        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0101-gmt"
+      ]
     },
     {
-      "title": "China plans stronger weather warnings",
-      "summary": "China's weather service says it plans to strengthen alerts for heatwaves, typhoons, and freezing conditions in 2027. The effort reflects increasing attention to helping communities prepare for disruptive weather.",
-      "discussionPrompt": "What weather alert changes your plans fastest: high wind, heavy snow, extreme heat, flooding, or a forecast that says 'maybe everything'?",
+      "title": "Panama Canal reports record revenue",
+      "summary": "The Panama Canal reported record revenue, according to the BBC’s latest world news bulletin.",
+      "discussionPrompt": "If you could take a slow trip through any famous canal or waterway, which would you choose?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Reuters"],
-      "sourceUrls": ["https://www.reuters.com/business/environment/china-strengthen-warnings-extreme-weather-2027-2026-12-16/"]
+      "sourceNames": [
+        "BBC World Service"
+      ],
+      "sourceUrls": [
+        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0101-gmt"
+      ]
     },
     {
-      "title": "European space plans look toward crewed missions",
-      "summary": "European Space Agency members have backed early work toward more independent human-spaceflight capability, including a European spacecraft concept. The proposal aims to give Europe more choices in future exploration partnerships.",
-      "discussionPrompt": "If a new crewed spacecraft needed one symbolic item on board, would you choose a tiny library, a music playlist, local art, or an absurdly good snack?",
+      "title": "Wales begins a plastic wet wipes ban",
+      "summary": "Wales has begun a ban on plastic wet wipes. The BBC reports that enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "discussionPrompt": "Have you found a reusable swap that actually made your daily routine easier?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Reuters"],
-      "sourceUrls": ["https://www.marketscreener.com/news/europe-backs-plan-to-boost-autonomy-develop-crewed-spacecraft-ce7850dfda8af525"]
+      "sourceNames": [
+        "BBC News"
+      ],
+      "sourceUrls": [
+        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
+      ]
     },
     {
-      "title": "A restored Bolivian church reopens",
-      "summary": "A 1608 church in Curahuara de Carangas, Bolivia, often called the 'Sistine Chapel of the Andes,' has reopened after restoration. The project brings renewed attention to its remarkable painted interiors and local heritage.",
-      "discussionPrompt": "For a day out, would you pick an old painted church, a castle, a museum, or an archaeological site where every room has competing theories?",
+      "title": "Japan raises interest rates",
+      "summary": "The Bank of Japan raised interest rates, as reported in the BBC’s morning world news bulletin.",
+      "discussionPrompt": "Do you pay attention when interest rates change, or only when your savings or borrowing costs make it obvious?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Reuters"],
-      "sourceUrls": ["https://www.reutersconnect.com/item/restored-1608-church-known-as-sistine-chapel-of-the-andes-reopens-in-bolivia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY4UEFGN05ZSw"]
+      "sourceNames": [
+        "BBC World Service"
+      ],
+      "sourceUrls": [
+        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0601-gmt"
+      ]
     },
     {
-      "title": "Canada focuses on cyber resilience",
-      "summary": "Canada continues to emphasize cyber resilience as governments, businesses, and households face growing digital-security challenges. The practical theme is familiar: updates, strong passwords, and two-step sign-in can prevent many routine problems.",
-      "discussionPrompt": "Which online-safety habit actually works for you: a password manager, updates right away, two-step sign-in, or recruiting a tech-savvy friend?",
+      "title": "EU challenges TikTok's infinite scroll",
+      "summary": "The European Union fined TikTok and directed the company to remove features including infinite scroll, citing concerns about risks to users.",
+      "discussionPrompt": "Have you ever opened an app for a minute and somehow lost half an hour? What helps you stop scrolling?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["CBC News"],
-      "sourceUrls": ["https://www.youtube.com/watch?v=Hqwaz1LboQw"]
+      "sourceNames": [
+        "Just Security"
+      ],
+      "sourceUrls": [
+        "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
+      ]
     },
     {
-      "title": "AI chip stocks help lift an uneven market",
-      "summary": "AI-related chip shares helped lift parts of Wall Street while many other stocks were weaker. Investors are still weighing high expectations for artificial intelligence against a mixed economic outlook.",
-      "discussionPrompt": "Do stock-market headlines feel useful to you, or like a scoreboard for a game where nobody gave out the rulebook?",
+      "title": "AI chip questions reach the Senate",
+      "summary": "US senators questioned the commerce secretary about how powerful Nvidia AI chips reached China despite export controls. Lawmakers said their investigation would continue.",
+      "discussionPrompt": "Does it surprise you how much attention a tiny computer chip can attract? What piece of everyday tech do you take for granted?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"]
+      "sourceNames": [
+        "The Christian Science Monitor"
+      ],
+      "sourceUrls": [
+        "https://www.csmonitor.com/Daily/2026/20261218"
+      ]
     },
     {
-      "title": "College sports rules face another eligibility debate",
-      "summary": "A Kentucky court ruling has affected the eligibility of several college athletes near postseason play. Schools are challenging the decision as the larger conversation about player rights and college-sports rules continues.",
-      "discussionPrompt": "Should college sports rules prioritize fairness, simplicity, player freedom, or tradition? Pick two—because apparently every rulebook needs a tough choice.",
+      "title": "A closer look at a conservation-area space project",
+      "summary": "A proposed rocket launch site in a South Australian conservation area has drawn concern from bird advocates about effects on threatened species.",
+      "discussionPrompt": "How would you weigh a new space project against protecting a habitat for rare birds?",
       "tone": "curious, casual, balanced",
-      "sourceNames": ["Associated Press"],
-      "sourceUrls": ["https://wfmj.producer.immergo.tv/story/370536820/ap-sports-summarybrief-at-809-am-est"]
+      "sourceNames": [
+        "The Guardian"
+      ],
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/environment%2Btone/news"
+      ]
     }
   ]
 }
