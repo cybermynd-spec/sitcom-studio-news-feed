@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-18T16:38:22.879Z",
+  "updatedUtc": "2026-12-19T16:55:36.609Z",
   "topics": [
     {
-      "title": "A time capsule for 2126",
-      "summary": "Sydney’s Powerhouse Parramatta buried a time capsule containing 100 objects, including native seeds, beach sand and a 3D-printed Minecraft sword. It is set to be opened in a century.",
-      "discussionPrompt": "What ordinary object from your life would make a great surprise for someone in 2126?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/culture/gallery/2026/dec/19/sydney-powerhouse-time-capsule-100-objects-to-be-opened-in-2126"
-      ]
-    },
-    {
-      "title": "A Scottish rewilding gift",
-      "summary": "A £40 million land gift will help the Scottish Wildlife Trust restore woodland, peatland and salmon rivers across four Highland estates.",
-      "discussionPrompt": "If you could restore one patch of nature near home, what would you hope to see return?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "The Guardian"
-      ],
-      "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
-      ]
-    },
-    {
-      "title": "Schools get more choice over AI search",
-      "summary": "Google changed course after concerns from educators and a settlement with the US Federal Trade Commission, giving schools a choice about using search with integrated AI tools.",
-      "discussionPrompt": "If you were setting up a classroom, where would an AI helper be useful, and where would you leave it out?",
+      "title": "Phones and schools",
+      "summary": "Massachusetts is among states restricting children's technology use as lawmakers consider how smartphones and social media affect students.",
+      "discussionPrompt": "What would your ideal school phone rule look like?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Christian Science Monitor"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261218"
+        "https://www.csmonitor.com/Daily/2026/20261219"
       ]
     },
     {
-      "title": "Netflix lands future World Cup rights",
-      "summary": "Netflix has secured rights to the 2030 and 2034 FIFA World Cups, with the BBC reporting plans to work with local groups on free public viewings.",
-      "discussionPrompt": "Would you rather watch a big match at home, in a packed café, or at a community screening?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC World Service"
-      ],
-      "sourceUrls": [
-        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0101-gmt"
-      ]
-    },
-    {
-      "title": "Panama Canal reports record revenue",
-      "summary": "The Panama Canal reported record revenue, according to the BBC’s latest world news bulletin.",
-      "discussionPrompt": "If you could take a slow trip through any famous canal or waterway, which would you choose?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC World Service"
-      ],
-      "sourceUrls": [
-        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0101-gmt"
-      ]
-    },
-    {
-      "title": "Wales begins a plastic wet wipes ban",
-      "summary": "Wales has begun a ban on plastic wet wipes. The BBC reports that enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "discussionPrompt": "Have you found a reusable swap that actually made your daily routine easier?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC News"
-      ],
-      "sourceUrls": [
-        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
-      ]
-    },
-    {
-      "title": "Japan raises interest rates",
-      "summary": "The Bank of Japan raised interest rates, as reported in the BBC’s morning world news bulletin.",
-      "discussionPrompt": "Do you pay attention when interest rates change, or only when your savings or borrowing costs make it obvious?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC World Service"
-      ],
-      "sourceUrls": [
-        "https://podscan.fm/podcasts/bbc-news/episodes/18122026-0601-gmt"
-      ]
-    },
-    {
-      "title": "EU challenges TikTok's infinite scroll",
-      "summary": "The European Union fined TikTok and directed the company to remove features including infinite scroll, citing concerns about risks to users.",
-      "discussionPrompt": "Have you ever opened an app for a minute and somehow lost half an hour? What helps you stop scrolling?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Just Security"
-      ],
-      "sourceUrls": [
-        "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
-      ]
-    },
-    {
-      "title": "AI chip questions reach the Senate",
-      "summary": "US senators questioned the commerce secretary about how powerful Nvidia AI chips reached China despite export controls. Lawmakers said their investigation would continue.",
-      "discussionPrompt": "Does it surprise you how much attention a tiny computer chip can attract? What piece of everyday tech do you take for granted?",
+      "title": "A year at the movies",
+      "summary": "A Christian Science Monitor critic has shared a list of the year's ten best films, looking beyond the biggest blockbusters.",
+      "discussionPrompt": "What movie from this year would you insist a friend watch?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Christian Science Monitor"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261218"
+        "https://www.csmonitor.com/Daily/2026/20261219"
       ]
     },
     {
-      "title": "A closer look at a conservation-area space project",
-      "summary": "A proposed rocket launch site in a South Australian conservation area has drawn concern from bird advocates about effects on threatened species.",
-      "discussionPrompt": "How would you weigh a new space project against protecting a habitat for rare birds?",
+      "title": "Route 66 turns 100",
+      "summary": "A new video looks at films featuring Route 66 as the historic American road marks its centennial.",
+      "discussionPrompt": "If we took a Route 66 road trip, what would be your must-stop roadside attraction?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Guardian"
+        "The Christian Science Monitor"
       ],
       "sourceUrls": [
-        "https://www.theguardian.com/environment/environment%2Btone/news"
+        "https://www.csmonitor.com/Daily/2026/20261219"
+      ]
+    },
+    {
+      "title": "A new chapter for Zealandia",
+      "summary": "New Scientist's latest issue explores evidence of dinosaurs in Zealandia long after the asteroid impact.",
+      "discussionPrompt": "Would you rather visit a lost continent or see a dinosaur in its natural habitat?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "New Scientist"
+      ],
+      "sourceUrls": [
+        "https://shop.newscientist.com/collections/back-issues/products/19-december-2026"
+      ]
+    },
+    {
+      "title": "The science of separate sleep",
+      "summary": "New Scientist's latest issue examines the claimed health benefits of couples sleeping separately.",
+      "discussionPrompt": "Are you a blanket hog or the person who suffers because of one?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "New Scientist"
+      ],
+      "sourceUrls": [
+        "https://shop.newscientist.com/collections/back-issues/products/19-december-2026"
+      ]
+    },
+    {
+      "title": "Supporting chip design in India",
+      "summary": "India has issued guidelines for its Semicon 2.0 chip-design support, including early funding and investment for eligible companies.",
+      "discussionPrompt": "If you could design a tiny chip to improve one everyday gadget, what would it do?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "AllIndia.news"
+      ],
+      "sourceUrls": [
+        "https://allindia.news/news/2026/12/19/"
+      ]
+    },
+    {
+      "title": "Extra trains for winter travel",
+      "summary": "India's Central Railway is adding 40 winter special trains to help accommodate festive travel demand.",
+      "discussionPrompt": "What's your ideal train journey: mountain views, a sleeper cabin, or a really good snack cart?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "AllIndia.news"
+      ],
+      "sourceUrls": [
+        "https://allindia.news/news/2026/12/19/"
+      ]
+    },
+    {
+      "title": "Tulum tourism faces headwinds",
+      "summary": "Tulum's tourism industry is dealing with reduced flights, growing seaweed and higher costs, according to a news roundup.",
+      "discussionPrompt": "When you pick a beach getaway, what matters most: quiet, food, scenery, or easy travel?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "AllIndia.news"
+      ],
+      "sourceUrls": [
+        "https://allindia.news/news/2026/12/19/"
+      ]
+    },
+    {
+      "title": "A new UN leadership search",
+      "summary": "Reuters reports that the UN may need a caretaker secretary-general after countries failed to reach a deal on the next leader.",
+      "discussionPrompt": "What skill would you want most in someone trying to get a room full of countries to agree?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Reuters via Arab News"
+      ],
+      "sourceUrls": [
+        "https://www.arabnews.com/world?page=323&service=rss&website%23lang=deleted"
+      ]
+    },
+    {
+      "title": "A roadmap for the Chagos Islands",
+      "summary": "Mauritius says it has agreed a roadmap with the UK concerning the Chagos Islands.",
+      "discussionPrompt": "What do you think makes a good long-term agreement between two countries?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "AFP via Arab News"
+      ],
+      "sourceUrls": [
+        "https://www.arabnews.com/world?page=323&service=rss&website%23lang=deleted"
       ]
     }
   ]
