@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-19T16:55:36.609Z",
+  "updatedUtc": "2026-12-22T16:08:01.817Z",
   "topics": [
     {
-      "title": "Phones and schools",
-      "summary": "Massachusetts is among states restricting children's technology use as lawmakers consider how smartphones and social media affect students.",
-      "discussionPrompt": "What would your ideal school phone rule look like?",
+      "title": "A prince's ancient burial shaft",
+      "summary": "Egyptian officials say a newly discovered burial shaft belonged to Prince Khaemwaset, a son of Ramses II.",
+      "discussionPrompt": "What ancient place would you most like to explore?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Christian Science Monitor"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261219"
+        "https://www.csmonitor.com/Daily/2026/20261222"
       ]
     },
     {
-      "title": "A year at the movies",
-      "summary": "A Christian Science Monitor critic has shared a list of the year's ten best films, looking beyond the biggest blockbusters.",
-      "discussionPrompt": "What movie from this year would you insist a friend watch?",
+      "title": "Gifts from around the world",
+      "summary": "The United Nations Gift Centre in New York features handcrafted items from many member states.",
+      "discussionPrompt": "What handmade gift would you pick to represent your hometown?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "The Christian Science Monitor"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261219"
+        "https://www.csmonitor.com/Daily/2026/20261222"
       ]
     },
     {
-      "title": "Route 66 turns 100",
-      "summary": "A new video looks at films featuring Route 66 as the historic American road marks its centennial.",
-      "discussionPrompt": "If we took a Route 66 road trip, what would be your must-stop roadside attraction?",
+      "title": "Holiday shopping slows",
+      "summary": "A UK retail survey reported weaker December sales and predicted subdued spending in January.",
+      "discussionPrompt": "Are you a holiday bargain hunter or do you avoid the crowds?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Christian Science Monitor"
+        "Aberdeen & Grampian Chamber of Commerce"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261219"
+        "https://www.agcc.co.uk/news-article/tuesday-december-22-2026-todays-national-business-headlines"
       ]
     },
     {
-      "title": "A new chapter for Zealandia",
-      "summary": "New Scientist's latest issue explores evidence of dinosaurs in Zealandia long after the asteroid impact.",
-      "discussionPrompt": "Would you rather visit a lost continent or see a dinosaur in its natural habitat?",
+      "title": "Researchers raise immigration concerns",
+      "summary": "More than 100 academics have warned that proposed UK settlement rule changes could affect science.",
+      "discussionPrompt": "What makes a city or workplace feel welcoming to people from elsewhere?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "New Scientist"
+        "Aberdeen & Grampian Chamber of Commerce"
       ],
       "sourceUrls": [
-        "https://shop.newscientist.com/collections/back-issues/products/19-december-2026"
+        "https://www.agcc.co.uk/news-article/tuesday-december-22-2026-todays-national-business-headlines"
       ]
     },
     {
-      "title": "The science of separate sleep",
-      "summary": "New Scientist's latest issue examines the claimed health benefits of couples sleeping separately.",
-      "discussionPrompt": "Are you a blanket hog or the person who suffers because of one?",
+      "title": "Wayne Rooney's football quiz",
+      "summary": "Former England captain Wayne Rooney is set to appear in a new BBC football quiz show.",
+      "discussionPrompt": "Who in this room would you choose as your quiz-show teammate?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "New Scientist"
+        "BBC News via CEOExpress"
       ],
       "sourceUrls": [
-        "https://shop.newscientist.com/collections/back-issues/products/19-december-2026"
+        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
       ]
     },
     {
-      "title": "Supporting chip design in India",
-      "summary": "India has issued guidelines for its Semicon 2.0 chip-design support, including early funding and investment for eligible companies.",
-      "discussionPrompt": "If you could design a tiny chip to improve one everyday gadget, what would it do?",
+      "title": "Winter weather and holiday trips",
+      "summary": "Rain, snow and strong winds are forecast in parts of the United States as people travel for Christmas.",
+      "discussionPrompt": "What's your favorite way to make a weather-delayed trip more bearable?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "AllIndia.news"
+        "BBC News via CEOExpress"
       ],
       "sourceUrls": [
-        "https://allindia.news/news/2026/12/19/"
+        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
       ]
     },
     {
-      "title": "Extra trains for winter travel",
-      "summary": "India's Central Railway is adding 40 winter special trains to help accommodate festive travel demand.",
-      "discussionPrompt": "What's your ideal train journey: mountain views, a sleeper cabin, or a really good snack cart?",
+      "title": "Choosing a solo Christmas",
+      "summary": "A BBC feature looks at why some people choose to spend Christmas on their own.",
+      "discussionPrompt": "What would your ideal quiet holiday day look like?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "AllIndia.news"
+        "BBC News via CEOExpress"
       ],
       "sourceUrls": [
-        "https://allindia.news/news/2026/12/19/"
+        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
       ]
     },
     {
-      "title": "Tulum tourism faces headwinds",
-      "summary": "Tulum's tourism industry is dealing with reduced flights, growing seaweed and higher costs, according to a news roundup.",
-      "discussionPrompt": "When you pick a beach getaway, what matters most: quiet, food, scenery, or easy travel?",
+      "title": "The year in science",
+      "summary": "A BBC feature reviews seven major scientific discoveries from the year.",
+      "discussionPrompt": "Which scientific discovery would you love to see in your lifetime?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "AllIndia.news"
+        "BBC News via CEOExpress"
       ],
       "sourceUrls": [
-        "https://allindia.news/news/2026/12/19/"
+        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
       ]
     },
     {
-      "title": "A new UN leadership search",
-      "summary": "Reuters reports that the UN may need a caretaker secretary-general after countries failed to reach a deal on the next leader.",
-      "discussionPrompt": "What skill would you want most in someone trying to get a room full of countries to agree?",
+      "title": "A new UN caretaker",
+      "summary": "The UN Security Council has recommended Catherine Pollard as caretaker secretary-general.",
+      "discussionPrompt": "What qualities would you want in someone leading a room full of different opinions?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Reuters via Arab News"
+        "Anadolu Agency"
       ],
       "sourceUrls": [
-        "https://www.arabnews.com/world?page=323&service=rss&website%23lang=deleted"
+        "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
       ]
     },
     {
-      "title": "A roadmap for the Chagos Islands",
-      "summary": "Mauritius says it has agreed a roadmap with the UK concerning the Chagos Islands.",
-      "discussionPrompt": "What do you think makes a good long-term agreement between two countries?",
+      "title": "Australia investigates data breaches",
+      "summary": "Australian cybersecurity officials say recent breaches targeting businesses were carried out by overseas criminal groups.",
+      "discussionPrompt": "What's one small digital habit you've picked up to keep your accounts safer?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "AFP via Arab News"
+        "Associated Press via WV News"
       ],
       "sourceUrls": [
-        "https://www.arabnews.com/world?page=323&service=rss&website%23lang=deleted"
+        "https://www.wvnews.com/newsfeed/us/ap-news-summary-at-2-03-a-m-est/article_6a4e26b9-2e25-5e1b-a8d7-1726c85fc2ea.html"
       ]
     }
   ]
