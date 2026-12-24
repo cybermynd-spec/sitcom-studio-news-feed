@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-22T16:08:01.817Z",
+  "updatedUtc": "2026-12-24T15:18:14Z",
   "topics": [
     {
-      "title": "A prince's ancient burial shaft",
-      "summary": "Egyptian officials say a newly discovered burial shaft belonged to Prince Khaemwaset, a son of Ramses II.",
-      "discussionPrompt": "What ancient place would you most like to explore?",
+      "title": "Surfing Santa rides again",
+      "summary": "In Southern California, Michael Pless Jr. carries on his father's holiday tradition by surfing in a Santa outfit.",
+      "discussionPrompt": "If you could give Santa a new way to travel, what would you pick?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Christian Science Monitor"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261222"
+        "https://apnews.com/article/2950b6130a1d624900d3e41ae1608dd5"
       ]
     },
     {
-      "title": "Gifts from around the world",
-      "summary": "The United Nations Gift Centre in New York features handcrafted items from many member states.",
-      "discussionPrompt": "What handmade gift would you pick to represent your hometown?",
+      "title": "A court ruling on smart glasses",
+      "summary": "A Dutch court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, citing privacy concerns about unnoticed recording.",
+      "discussionPrompt": "Would you try smart glasses, and what would make you comfortable around them?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "The Christian Science Monitor"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.csmonitor.com/Daily/2026/20261222"
+        "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
       ]
     },
     {
-      "title": "Holiday shopping slows",
-      "summary": "A UK retail survey reported weaker December sales and predicted subdued spending in January.",
-      "discussionPrompt": "Are you a holiday bargain hunter or do you avoid the crowds?",
+      "title": "Christmas Eve in Bethlehem",
+      "summary": "Thousands gathered in Bethlehem's Manger Square for Christmas Eve, with scout bands, decorations and a sense of cautious hope.",
+      "discussionPrompt": "What kind of community celebration makes a place feel special to you?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Aberdeen & Grampian Chamber of Commerce"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.agcc.co.uk/news-article/tuesday-december-22-2026-todays-national-business-headlines"
+        "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a"
       ]
     },
     {
-      "title": "Researchers raise immigration concerns",
-      "summary": "More than 100 academics have warned that proposed UK settlement rule changes could affect science.",
-      "discussionPrompt": "What makes a city or workplace feel welcoming to people from elsewhere?",
+      "title": "Markets head into the holiday",
+      "summary": "U.S. stocks rose on Thursday during a shortened trading session before the Christmas market closure.",
+      "discussionPrompt": "Do you check the markets, or would you rather leave the numbers alone over a holiday?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Aberdeen & Grampian Chamber of Commerce"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.agcc.co.uk/news-article/tuesday-december-22-2026-todays-national-business-headlines"
+        "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
       ]
     },
     {
-      "title": "Wayne Rooney's football quiz",
-      "summary": "Former England captain Wayne Rooney is set to appear in a new BBC football quiz show.",
-      "discussionPrompt": "Who in this room would you choose as your quiz-show teammate?",
+      "title": "A trade truce gets more time",
+      "summary": "The United States and China agreed to extend their trade truce for six months, adding some stability for businesses planning ahead.",
+      "discussionPrompt": "When you're making plans, do you prefer a short trial period or a long commitment?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "BBC News via CEOExpress"
+        "Associated Press"
       ],
       "sourceUrls": [
-        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
+        "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
       ]
     },
     {
-      "title": "Winter weather and holiday trips",
-      "summary": "Rain, snow and strong winds are forecast in parts of the United States as people travel for Christmas.",
-      "discussionPrompt": "What's your favorite way to make a weather-delayed trip more bearable?",
+      "title": "The Cold Moon shines",
+      "summary": "December's full Cold Moon is a supermoon, appearing close to Earth and offering skywatchers a striking holiday sight.",
+      "discussionPrompt": "Would you brave a chilly evening for a good view of the moon?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "BBC News via CEOExpress"
+        "Space.com"
       ],
       "sourceUrls": [
-        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
+        "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect"
       ]
     },
     {
-      "title": "Choosing a solo Christmas",
-      "summary": "A BBC feature looks at why some people choose to spend Christmas on their own.",
-      "discussionPrompt": "What would your ideal quiet holiday day look like?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC News via CEOExpress"
-      ],
-      "sourceUrls": [
-        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
-      ]
-    },
-    {
-      "title": "The year in science",
-      "summary": "A BBC feature reviews seven major scientific discoveries from the year.",
-      "discussionPrompt": "Which scientific discovery would you love to see in your lifetime?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC News via CEOExpress"
-      ],
-      "sourceUrls": [
-        "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=959&tab=nc"
-      ]
-    },
-    {
-      "title": "A new UN caretaker",
-      "summary": "The UN Security Council has recommended Catherine Pollard as caretaker secretary-general.",
-      "discussionPrompt": "What qualities would you want in someone leading a room full of different opinions?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Anadolu Agency"
-      ],
-      "sourceUrls": [
-        "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
-      ]
-    },
-    {
-      "title": "Australia investigates data breaches",
-      "summary": "Australian cybersecurity officials say recent breaches targeting businesses were carried out by overseas criminal groups.",
-      "discussionPrompt": "What's one small digital habit you've picked up to keep your accounts safer?",
+      "title": "Lagos celebrates Detty December",
+      "summary": "Lagos is buzzing with end-of-year events as Detty December draws visitors and members of Nigeria's diaspora to the city.",
+      "discussionPrompt": "If you could drop into a celebration anywhere in the world, where would you go?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Associated Press via WV News"
       ],
       "sourceUrls": [
-        "https://www.wvnews.com/newsfeed/us/ap-news-summary-at-2-03-a-m-est/article_6a4e26b9-2e25-5e1b-a8d7-1726c85fc2ea.html"
+        "https://www.wvnews.com/newsfeed/us/ap-joy-wonder-discovery-summarybrief-at-5-04-a-m-est/article_0ac465da-06ee-52db-b86e-471dac151382.html"
+      ]
+    },
+    {
+      "title": "Santa tracking takes off",
+      "summary": "NORAD volunteers are fielding calls as the long-running Christmas Eve Santa-tracking tradition returns.",
+      "discussionPrompt": "Would you rather track Santa's trip or help plan his route?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press via WV News"
+      ],
+      "sourceUrls": [
+        "https://www.wvnews.com/newsfeed/us/ap-joy-wonder-discovery-summarybrief-at-5-04-a-m-est/article_0ac465da-06ee-52db-b86e-471dac151382.html"
+      ]
+    },
+    {
+      "title": "An ancient mosaic emerges",
+      "summary": "Archaeologists have uncovered part of an ancient mosaic at Mieza in northern Greece, where Aristotle is believed to have taught Alexander the Great.",
+      "discussionPrompt": "If you found a hidden mosaic, what picture would you hope was underneath?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press via WV News"
+      ],
+      "sourceUrls": [
+        "https://www.wvnews.com/newsfeed/us/ap-joy-wonder-discovery-summarybrief-at-5-04-a-m-est/article_0ac465da-06ee-52db-b86e-471dac151382.html"
+      ]
+    },
+    {
+      "title": "Holiday travel meets winter weather",
+      "summary": "Snow, rain and wind have disrupted holiday travel across parts of the United States, with flight delays and difficult road conditions.",
+      "discussionPrompt": "What's your favorite way to pass the time when a trip gets delayed?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://apnews.com/article/b6f5cac849e1807df84455ea1d38fcf4"
       ]
     }
   ]
