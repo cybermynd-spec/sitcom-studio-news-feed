@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-25T16:26:33Z",
+  "updatedUtc": "2026-12-26T16:24:07.098Z",
   "topics": [
     {
-      "title": "A Christmas message of compassion",
-      "summary": "Pope Leo XIV used his Christmas Day message to call attention to people affected by conflict and to those experiencing loneliness or homelessness.",
-      "discussionPrompt": "What small gesture makes people feel included during the holidays?",
+      "title": "Boxing Day shopping starts steadily",
+      "summary": "Early UK retail data showed overall Boxing Day visits close to last year's level, while shopping centres saw more visitors.",
+      "discussionPrompt": "Are you a sale-day browser or a stay-home-and-relax person?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Press Association"
+      ],
+      "sourceUrls": [
+        "https://finance.yahoo.com/economy/articles/boxing-day-sales-off-steady-134706240.html"
+      ]
+    },
+    {
+      "title": "Australian shoppers look for deals",
+      "summary": "Australian retailers forecast busy Boxing Day sales, with household goods expected to be a popular category.",
+      "discussionPrompt": "What's the most useful thing you've ever found on sale?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Australian Associated Press"
+      ],
+      "sourceUrls": [
+        "https://michaelwest.com.au/boxing-day-sales-rush-despite-tightened-purse-strings-aap/"
+      ]
+    },
+    {
+      "title": "Solar display stretches across the Sun",
+      "summary": "NOAA's GOES-19 satellite observed a huge twisting structure of plasma on the Sun on Christmas Day.",
+      "discussionPrompt": "If you could safely watch any space phenomenon up close, what would you pick?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "SpaceWeather.com"
+      ],
+      "sourceUrls": [
+        "https://spaceweather.com/?item=08042007news"
+      ]
+    },
+    {
+      "title": "Space station repair takes patience",
+      "summary": "Astronauts Anil Menon and Joshua Kutryk began replacing a failed space station cooling pump, but a stuck connection slowed their Christmas Eve spacewalk.",
+      "discussionPrompt": "What's the most stubborn repair you've ever attempted?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Gulf Times"
+      ],
+      "sourceUrls": [
+        "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/main-20261226-1-1798233558.pdf"
+      ]
+    },
+    {
+      "title": "A new rule for football sponsorships",
+      "summary": "UK ministers say Premier League clubs must end sponsorship deals with unlicensed gambling operators from August 2027.",
+      "discussionPrompt": "If you could choose a fun sponsor for a football team, who would it be?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "BBC World Service"
+      ],
+      "sourceUrls": [
+        "https://podscan.fm/podcasts/bbc-news/episodes/26122026-0601-gmt"
+      ]
+    },
+    {
+      "title": "Sunlight research explores health effects",
+      "summary": "A new study brings together population health and molecular biology to explore possible health effects of sunlight beyond vitamin D.",
+      "discussionPrompt": "What's your favorite way to enjoy a bit of daylight in winter?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Press Association"
+      ],
+      "sourceUrls": [
+        "https://news.johnwarburton.net/"
+      ]
+    },
+    {
+      "title": "Delivery riders and road safety",
+      "summary": "A proposed app aims to improve safety for delivery riders, as a survey found many couriers are concerned about their safety.",
+      "discussionPrompt": "What small change would make getting around your neighborhood easier?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Press Association"
+      ],
+      "sourceUrls": [
+        "https://news.johnwarburton.net/"
+      ]
+    },
+    {
+      "title": "Kids' chores and pocket money",
+      "summary": "A pocket money app has published an analysis of children's paid tasks and earnings in 2026.",
+      "discussionPrompt": "Which childhood chore would you happily outsource forever?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Press Association"
+      ],
+      "sourceUrls": [
+        "https://news.johnwarburton.net/"
+      ]
+    },
+    {
+      "title": "Australia's online sale preparations",
+      "summary": "Australia Post says it is preparing for shoppers who choose online Boxing Day deals.",
+      "discussionPrompt": "When you shop online, do you know exactly what you want or end up browsing?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Australian Associated Press"
+      ],
+      "sourceUrls": [
+        "https://michaelwest.com.au/boxing-day-sales-rush-despite-tightened-purse-strings-aap/"
+      ]
+    },
+    {
+      "title": "A quiet week for economic data",
+      "summary": "The final week of the year is expected to bring relatively few economic releases and a holiday-shortened US stock market week.",
+      "discussionPrompt": "Do you like the quieter days between holidays, or do you get restless?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Associated Press"
       ],
       "sourceUrls": [
-        "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e"
-      ]
-    },
-    {
-      "title": "Japan and China markets trade on Christmas",
-      "summary": "Shares fell in Tokyo and Shanghai during quiet Christmas Day trading, while many other Asian markets were closed for the holiday.",
-      "discussionPrompt": "Do you like having a complete holiday break, or do you enjoy when some places stay open?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Associated Press"
-      ],
-      "sourceUrls": [
-        "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1"
-      ]
-    },
-    {
-      "title": "China outlines future moon missions",
-      "summary": "China's space agency says it plans two lunar missions in 2027, including a survey of the moon's south pole and a lunar lander test.",
-      "discussionPrompt": "If you could choose one place on the moon to explore, what would you want to see?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Anadolu Agency"
-      ],
-      "sourceUrls": [
-        "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
-      ]
-    },
-    {
-      "title": "A new look at light before birth",
-      "summary": "University of Waikato researchers used computer modeling to examine how light travels through maternal tissue, challenging the assumption that the womb is entirely dark.",
-      "discussionPrompt": "What's a familiar assumption you'd love to see scientists investigate?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Anadolu Agency"
-      ],
-      "sourceUrls": [
-        "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
-      ]
-    },
-    {
-      "title": "Christmas underwater in Seoul",
-      "summary": "Seoul's Lotte World Aquarium is hosting a festive underwater show in which costumed aquarists communicate with hand signs.",
-      "discussionPrompt": "What kind of underwater holiday show would you put on?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "ABS-CBN News"
-      ],
-      "sourceUrls": [
-        "https://www.abs-cbn.com/news/world/2026/12/25/from-diving-santas-to-festive-elephants-christmas-cheer-spreads-worldwide-0928"
-      ]
-    },
-    {
-      "title": "A holiday scene inside a cave",
-      "summary": "Performers brought a living nativity scene to Slovenia's Postojna Cave during the Christmas season, combining music and theater in an underground setting.",
-      "discussionPrompt": "Would you rather see a show in a cave, a castle or an outdoor park?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "ABS-CBN News"
-      ],
-      "sourceUrls": [
-        "https://www.abs-cbn.com/news/world/2026/12/25/from-diving-santas-to-festive-elephants-christmas-cheer-spreads-worldwide-0928"
-      ]
-    },
-    {
-      "title": "Dogs dress up for a Bolivian parade",
-      "summary": "La Paz hosted its annual Navidad en Familia parade this month, with decorated floats, mascots and dogs in holiday costumes.",
-      "discussionPrompt": "If your pet joined a parade, what costume would suit their personality?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "ABS-CBN News"
-      ],
-      "sourceUrls": [
-        "https://www.abs-cbn.com/news/world/2026/12/25/from-diving-santas-to-festive-elephants-christmas-cheer-spreads-worldwide-0928"
-      ]
-    },
-    {
-      "title": "A chilly festive swim in Budapest",
-      "summary": "Dozens of people in festive swimwear and hats braved cold weather in Budapest earlier this month to spread Christmas cheer.",
-      "discussionPrompt": "Would you try a winter swim, or would you be cheering from somewhere warm?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "ABS-CBN News"
-      ],
-      "sourceUrls": [
-        "https://www.abs-cbn.com/news/world/2026/12/25/from-diving-santas-to-festive-elephants-christmas-cheer-spreads-worldwide-0928"
-      ]
-    },
-    {
-      "title": "Christmas lunch opens its doors in Malta",
-      "summary": "Caritas Malta is holding its annual Christmas lunch in Floriana for people who are alone or in need, with a hot meal and entertainment.",
-      "discussionPrompt": "What would you bring to a big community holiday lunch?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "MaltaToday"
-      ],
-      "sourceUrls": [
-        "https://www.maltatoday.com.mt/news/world/146495/_christmas_celebrated_around_the_world_amid_continuing_calls_for_peace"
-      ]
-    },
-    {
-      "title": "Christmas traditions across continents",
-      "summary": "A Ghana News Agency feature explores how Christmas celebrations vary around the world, from illuminated German markets to traditional meals in Ghana.",
-      "discussionPrompt": "Which holiday tradition from another place would you like to try?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Ghana News Agency"
-      ],
-      "sourceUrls": [
-        "https://gna.org.gh/2026/12/from-lanterns-to-beaches-christmas-takes-different-forms-across-continents/"
+        "https://news.johnwarburton.net/"
       ]
     }
   ]
