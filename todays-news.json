@@ -1,124 +1,124 @@
 {
-  "updatedUtc": "2026-12-26T16:24:07.098Z",
+  "updatedUtc": "2026-12-27T15:42:18Z",
   "topics": [
     {
-      "title": "Boxing Day shopping starts steadily",
-      "summary": "Early UK retail data showed overall Boxing Day visits close to last year's level, while shopping centres saw more visitors.",
-      "discussionPrompt": "Are you a sale-day browser or a stay-home-and-relax person?",
+      "title": "Astronauts return to station repairs",
+      "summary": "NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk prepared for another spacewalk to repair a cooling system on the International Space Station.",
+      "discussionPrompt": "What repair would you least want to tackle while floating in space?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Press Association"
+        "NASA"
       ],
       "sourceUrls": [
-        "https://finance.yahoo.com/economy/articles/boxing-day-sales-off-steady-134706240.html"
+        "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/"
       ]
     },
     {
-      "title": "Australian shoppers look for deals",
-      "summary": "Australian retailers forecast busy Boxing Day sales, with household goods expected to be a popular category.",
-      "discussionPrompt": "What's the most useful thing you've ever found on sale?",
+      "title": "New AI memory chips enter production",
+      "summary": "South Korean chipmaker SK Hynix says it has begun producing its next generation of high-bandwidth memory chips, with early units intended for customer testing.",
+      "discussionPrompt": "What everyday device would you most like to see get a speed boost?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "Australian Associated Press"
+        "Reuters"
       ],
       "sourceUrls": [
-        "https://michaelwest.com.au/boxing-day-sales-rush-despite-tightened-purse-strings-aap/"
+        "https://www.kslm.news/news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-my58dio5"
       ]
     },
     {
-      "title": "Solar display stretches across the Sun",
-      "summary": "NOAA's GOES-19 satellite observed a huge twisting structure of plasma on the Sun on Christmas Day.",
-      "discussionPrompt": "If you could safely watch any space phenomenon up close, what would you pick?",
+      "title": "British Columbia cleans up after storm",
+      "summary": "Crews are restoring power after a holiday windstorm and coastal flooding in British Columbia; the weather also disrupted ferry travel.",
+      "discussionPrompt": "What small comfort do you appreciate most when a storm keeps you indoors?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
-        "SpaceWeather.com"
+        "The Canadian Press"
       ],
       "sourceUrls": [
-        "https://spaceweather.com/?item=08042007news"
+        "https://infonews.ca/news/8019067/cleanup-continues-across-bc-after-holiday-storm-triggers-outages-and-cancellations/"
       ]
     },
     {
-      "title": "Space station repair takes patience",
-      "summary": "Astronauts Anil Menon and Joshua Kutryk began replacing a failed space station cooling pump, but a stuck connection slowed their Christmas Eve spacewalk.",
-      "discussionPrompt": "What's the most stubborn repair you've ever attempted?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Space Cyborg"
-      ],
-      "sourceUrls": [
-        "https://spacecyborg.com/news/"
-      ]
-    },
-    {
-      "title": "A new rule for football sponsorships",
-      "summary": "UK ministers say Premier League clubs must end sponsorship deals with unlicensed gambling operators from August 2027.",
-      "discussionPrompt": "If you could choose a fun sponsor for a football team, who would it be?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "BBC World Service"
-      ],
-      "sourceUrls": [
-        "https://podscan.fm/podcasts/bbc-news/episodes/26122026-0601-gmt"
-      ]
-    },
-    {
-      "title": "Sunlight research explores health effects",
-      "summary": "A new study brings together population health and molecular biology to explore possible health effects of sunlight beyond vitamin D.",
-      "discussionPrompt": "What's your favorite way to enjoy a bit of daylight in winter?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Press Association"
-      ],
-      "sourceUrls": [
-        "https://news.johnwarburton.net/"
-      ]
-    },
-    {
-      "title": "Delivery riders and road safety",
-      "summary": "A proposed app aims to improve safety for delivery riders, as a survey found many couriers are concerned about their safety.",
-      "discussionPrompt": "What small change would make getting around your neighborhood easier?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Press Association"
-      ],
-      "sourceUrls": [
-        "https://news.johnwarburton.net/"
-      ]
-    },
-    {
-      "title": "Kids' chores and pocket money",
-      "summary": "A pocket money app has published an analysis of children's paid tasks and earnings in 2026.",
-      "discussionPrompt": "Which childhood chore would you happily outsource forever?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Press Association"
-      ],
-      "sourceUrls": [
-        "https://news.johnwarburton.net/"
-      ]
-    },
-    {
-      "title": "Australia's online sale preparations",
-      "summary": "Australia Post says it is preparing for shoppers who choose online Boxing Day deals.",
-      "discussionPrompt": "When you shop online, do you know exactly what you want or end up browsing?",
-      "tone": "curious, casual, balanced",
-      "sourceNames": [
-        "Australian Associated Press"
-      ],
-      "sourceUrls": [
-        "https://michaelwest.com.au/boxing-day-sales-rush-despite-tightened-purse-strings-aap/"
-      ]
-    },
-    {
-      "title": "A quiet week for economic data",
-      "summary": "The final week of the year is expected to bring relatively few economic releases and a holiday-shortened US stock market week.",
-      "discussionPrompt": "Do you like the quieter days between holidays, or do you get restless?",
+      "title": "Flames edge Canucks in close game",
+      "summary": "Calgary beat Vancouver 2-1 on Saturday, with Jake Middleton scoring the winning goal in the third period.",
+      "discussionPrompt": "Do you prefer a close game that keeps you guessing or a big comfortable win?",
       "tone": "curious, casual, balanced",
       "sourceNames": [
         "Associated Press"
       ],
       "sourceUrls": [
-        "https://news.johnwarburton.net/"
+        "https://m.riverbender.com/topnews/details.cfm?id=528622"
+      ]
+    },
+    {
+      "title": "Panthers pull ahead in division",
+      "summary": "Florida returned from the NHL holiday break with a 4-1 win over Tampa Bay, moving four points clear of the Lightning in the Atlantic Division.",
+      "discussionPrompt": "If you could invent a friendly sports rivalry, which two cities or teams would you pick?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://meadowlakenow.com/2026/12/27/nhl-roundup-panthers-beat-lightning-4-1-moving-4-points-clear-in-atlantic-division/"
+      ]
+    },
+    {
+      "title": "A father-son NBA matchup",
+      "summary": "LeBron James and his son Bronny played against each other for the first time during Philadelphia's Christmas Day win over the Los Angeles Lakers.",
+      "discussionPrompt": "Would you enjoy competing against a family member in front of a crowd?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://central-ncn.producer.immergo.tv/story/370539227/ap-sports-summarybrief-at-1254-am-est"
+      ]
+    },
+    {
+      "title": "Boxing Day cricket continues",
+      "summary": "New Zealand reached 109 for three at the close of the second day of its Boxing Day Test against Australia.",
+      "discussionPrompt": "What's a holiday tradition you'd happily turn into a friendly competition?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Associated Press"
+      ],
+      "sourceUrls": [
+        "https://sports.yahoo.com/cricket/articles/asian-sports-headlines-6-22-050000530.html"
+      ]
+    },
+    {
+      "title": "A meteor shower over a waterfall",
+      "summary": "NASA's Astronomy Picture of the Day features Geminid meteors photographed above the Mangyu Waterfall.",
+      "discussionPrompt": "Where would you set up a blanket for the perfect night of stargazing?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "NASA"
+      ],
+      "sourceUrls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+      ]
+    },
+    {
+      "title": "Volunteers count winter birds",
+      "summary": "Birdwatchers are taking part in the annual Christmas Bird Count, with an Escondido count scheduled for December 27. The counts help collect information on bird populations.",
+      "discussionPrompt": "If you joined a neighborhood bird count, what bird would you hope to spot?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "Palomar Audubon Society"
+      ],
+      "sourceUrls": [
+        "https://palomaraudubon.org/wp-content/uploads/2026/11/PAS-November-December-Newsletter-11-1-2026-Revised-Version-PDF.pdf"
+      ]
+    },
+    {
+      "title": "Canada's energy projects look to 2027",
+      "summary": "The Canadian Press reviewed upcoming milestones for Canadian energy projects, including a proposed West Coast pipeline and liquefied natural gas projects.",
+      "discussionPrompt": "When a big project is proposed near a community, what questions would you want answered first?",
+      "tone": "curious, casual, balanced",
+      "sourceNames": [
+        "The Canadian Press"
+      ],
+      "sourceUrls": [
+        "https://nanaimonewsnow.com/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/"
       ]
     }
   ]
